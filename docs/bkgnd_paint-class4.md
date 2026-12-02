@@ -17,11 +17,7 @@
 
 ## Fill color
 
-**Verified.** Property `0x429d` is handled by `FUN_10e8_0adc`. It falls through to the same return as property `0x400d`:
-
-```
-return *(uint *)(iVar2 + 0x5b);
-```
+**Verified.** Property `0x429d` is handled by `FUN_10e8_0adc`. It falls through to the same return as property `0x400d`: the four bytes at offset `0x5B`, read as one unsigned value.
 
 **Verified.** Ghidra typed that function as returning 16 bits. `TBXGETBKGNDRGBFILLCOLOR` (`1268:0d04`) treats the return as a dword, writes both halves, and clears byte 3. `LOCKPATTERN` reads the same color as the word at `+0x5B` and the word at `+0x5D`. Blue is the byte at `+0x5D`.
 
@@ -54,3 +50,5 @@ Stock brushes, from `GETSTOCKOBJECT` at init:
 **Verified.** The tile path is `FUN_1098_0514`. It does `SETTEXTCOLOR` with `+0x57`, `SETBKCOLOR` with `+0x5B`, and selects the tile with `pattern << 3`.
 
 **Verified.** For a color viewer, use the left column.
+
+`FUN_10c8_0382` and `FUN_10c8_02fc` are cited only in this note.
