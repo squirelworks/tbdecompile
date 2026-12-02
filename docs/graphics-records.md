@@ -16,6 +16,9 @@ Reader-level results are the live object and the painters. Author-level results 
 | Shell handoff | `WM_PAINT` to `CLIENTTOPAGE`, then BAS ordinal 26 | **Verified from project notes** | `archive/prior/research/rtm-paint-path.md` |
 | On-disk polygon | kind `0400` at `+0x0C`, count `+0x1A`, pairs `+0x22` | **Unverified** as a named load | `archive/sheets/tbwp0033/`. The live painter reads `+0x30` and `+0x32`, not this pair |
 | Bounds-only rectangle | four twip words and a fill, tail marker `01 00 00 04` | **Unverified** as a named load | same sheet, and `archive/prior/record/05-graphics.md` |
+| Raster op | object `+0x1F` | **Verified from project notes** as the BitBlt trace's flag | `archive/prior/record/04-objects.md`. The copy from a source structure is **Unverified** |
+| GDI handle | object `+0x3B` | **Verified from project notes** as the field the trace named | same chapter. Which create pairs with it is **Unverified** |
+| Stroke words | `+0x17`, `+0x19`, `+0x1B`, `+0x1D` | **Verified from project notes** as a copy by `FUN_12c8_0ef8` | same chapter. [Paint](paint.md) also has a pattern index at `+0x17`. The two notes disagree |
 
 Page names are not part of these layouts.
 

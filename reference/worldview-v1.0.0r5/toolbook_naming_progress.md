@@ -2,6 +2,8 @@
 
 Generated 2026-10-11. Pattern-based nameable functions across decompiled modules.
 
+Coverage of 17.5 percent is the share a pattern marked nameable. It is not a count of confirmed names. The note says 8 of 13 modules were analyzed. Rows marked "not analyzed" and blank Nameable cells are not zeros. The unique total is the figure this note prints. It is not a sum of the per-module column.
+
 ## Overall
 
 | Metric | Value |

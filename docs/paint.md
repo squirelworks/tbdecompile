@@ -4,25 +4,25 @@
 
 ## Reader level
 
-**Unverified.** From project notes, cross-checked against `archive/prior/record/05-graphics.md` and the SoftICE print.
+**Unverified.** From project notes, cross-checked against `archive/prior/record/05-graphics.md` and the SoftICE print. The reader-painter table is the section Reader painters. Author level is only the create path. An earlier draft put the painter table after the author heading and marked these paragraphs "Verify, and it holds" or "From project notes" without the label used on the rest of the page.
 
-**Verify, and it holds.** The project note names polygon painting as TB80BAS segment `0x82`, `PaintPolygon` at offset `0x376` (`FUN_1408_0376`). The listing rule is `0x1000 + (NE − 1) × 8`. NE segment `0x82` is 130 decimal, and `(130 − 1) × 8 + 0x1000 = 0x1408`. Segment `0x82` and Ghidra base `1408` are that one segment. `FUN_1408_0376` copies the count at object `+0x30` and the point-array pointer at `+0x32`, then calls `GDI!POLYGON`.
+**Verified from project notes.** The project note names polygon painting as TB80BAS segment `0x82`, `PaintPolygon` at offset `0x376` (`FUN_1408_0376`). The listing rule is `0x1000 + (NE − 1) × 8`. NE segment `0x82` is 130 decimal, and `(130 − 1) × 8 + 0x1000 = 0x1408`. Segment `0x82` and Ghidra base `1408` are that one segment. `FUN_1408_0376` copies the count at object `+0x30` and the point-array pointer at `+0x32`, then calls `GDI!POLYGON`.
 
-**From project notes.** Screen position is stored twips divided by 15 when the DPI factors are 96. The function is `ScaleTwipsToScreen`, segment 2, offset `0x1DD` (`FUN_1008_01dd`). The same listing rule puts NE segment 2 at Ghidra base `1008`. The body computes `(coord * factor + 0x2D0) / 0x5A0`, with factors `DAT_1630_01a6` and `DAT_1630_01a8`. Division by 15 is the case where both factors are 96.
+**Verified from project notes.** Screen position is stored twips divided by 15 when the DPI factors are 96. The function is `ScaleTwipsToScreen`, segment 2, offset `0x1DD` (`FUN_1008_01dd`). The same listing rule puts NE segment 2 at Ghidra base `1008`. The body computes `(coord * factor + 0x2D0) / 0x5A0`, with factors `DAT_1630_01a6` and `DAT_1630_01a8`. Division by 15 is the case where both factors are 96.
 
-**From project notes.** An arc is segment `0x7B`, with four twip pairs starting at object `+0x25`. Under the listing rule, NE `0x7B` is Ghidra base `13D0`. The rename list's `PaintArc` is `FUN_10a0_0558`, a different base. **Unverified:** that `10A0:0558` is the segment-`0x7B` painter. Both addresses are in the notes. The fill the graphics note records is at `+0x18`. Bounds stay at `+0x0F`.
+**Verified from project notes.** An arc is segment `0x7B`, with four twip pairs starting at object `+0x25`. Under the listing rule, NE `0x7B` is Ghidra base `13D0`. The rename list's `PaintArc` is `FUN_10a0_0558`, a different base. **Unverified:** that `10A0:0558` is the segment-`0x7B` painter. Both addresses are in the notes. The fill the graphics note records is at `+0x18`. Bounds stay at `+0x0F`.
 
 ### On-disk graphics records
 
-**From project notes.** A polygon record is a `14 00 00` chunk whose kind word is `0400`. The Book Format print puts that kind at `+0x0C`, the point count at `+0x1A`, and the twip pairs at `+0x22`. **Unverified** as a named load: no function is cited for `+0x1A` or `+0x22`. The live painter reads `+0x30` and `+0x32`, which is the object after load, not that on-disk pair. An earlier note that stored an inline point list at live `+0x22` was superseded by the `+0x30` / `+0x32` reading.
+**Verified from project notes.** A polygon record is a `14 00 00` chunk whose kind word is `0400`. The Book Format print puts that kind at `+0x0C`, the point count at `+0x1A`, and the twip pairs at `+0x22`. **Unverified** as a named load: no function is cited for `+0x1A` or `+0x22`. The live painter reads `+0x30` and `+0x32`, which is the object after load, not that on-disk pair. An earlier note that stored an inline point list at live `+0x22` was superseded by the `+0x30` / `+0x32` reading.
 
-**From project notes.** A content rectangle is bounds only: four twip words and a fill. The graphics chapter adds a zero dword, a fill dword, and the marker `01 00 00 04` after those four words. **Unverified** as a named load. The marker is a file observation.
+**Verified from project notes.** A content rectangle is bounds only: four twip words and a fill. The graphics chapter adds a zero dword, a fill dword, and the marker `01 00 00 04` after those four words. **Unverified** as a named load. The marker is a file observation.
 
 **Unverified.** Those two record shapes are the ones a diagram page uses: repeated polygons, and rectangles that store only a box and a fill. Page names are not part of the layout.
 
 ## Author level
 
-**From project notes.** `CDBSENDCREATE` (ordinal 51, `12c8:00BC`) creates or rewrites objects from the author UI. It is not on the runtime book-open path. `FUN_12c8_0ef8` (`12c8:0EF8`) writes the four bounds words at `+0x0F`, `+0x11`, `+0x13`, and `+0x15` on that author path. The disk `14 00 00` record is a different shape from the structure it copies. See [Book file](tbk.md).
+**Verified from project notes.** `CDBSENDCREATE` (ordinal 51, `12c8:00BC`) creates or rewrites objects from the author UI. It is not on the runtime book-open path. `FUN_12c8_0ef8` (`12c8:0EF8`) writes the four bounds words at `+0x0F`, `+0x11`, `+0x13`, and `+0x15` on that author path. The disk `14 00 00` record is a different shape from the structure it copies. See [Book file](tbk.md).
 
 ## Handoff
 
@@ -32,7 +32,7 @@
 
 **Verified from project notes.** The export note for `EGYPTCLIENTWNDPROC` says message `0x0F` is paint, and that the case calls `FUN_1070_0be0`, or `GETUPDATERECT`, or `FUN_1060_0dca`, from the flags at the window struct `+0x124` and `+0x126`. Message `0x14` returns 1, so the default background erase does not run. The entry offset of `EGYPTCLIENTWNDPROC` is not copied here.
 
-## Painters
+## Reader painters
 
 | Painter | Where | GDI |
 |---|---|---|

@@ -16,7 +16,7 @@ Object-type names (Page, Button, Field, Picture, Polygon, Arc, Curve, Rectangle,
 
 OpenScript bytecode is stored in the page records. The keyword tables are NE resources 0x77 and 0x78 in `TB80CMP`. A decoder now correctly expands both the keyword lookups and the 0xC0–0xFF back-references, producing readable handlers (“go to page "P400"”, “send next”, etc.). For `[redacted: book-specific password material, withheld]` this yielded dozens of usable handlers.
 
-Polygon geometry (the case that has been solved) is stored in `14 00 00` subtype-0 records whose kind field is `04 00`. The point count is a word at a known offset, followed by x,y twip pairs. Screen coordinates are obtained by the scale `(stored * 96 + 720) / 1440` (equivalently stored/15 when the DPI factors are 96). Fill color is a dword in the same record. This layout was confirmed both statically and by live GDI!POLYGON traces.
+Polygon geometry that the live painter draws is stored in `14 00 00` subtype-0 records whose kind field is `04 00`. The live painter is named. The load from the on-disk count and point list into that painter is not. The point count is a word at a known offset, followed by x,y twip pairs. Screen coordinates are obtained by the scale `(stored * 96 + 720) / 1440` (equivalently stored/15 when the DPI factors are 96). Fill color is a dword in the same record. This layout was confirmed both statically and by live GDI!POLYGON traces.
 
 ## 3. What the modern readers already do
 
