@@ -6,6 +6,7 @@ Proposed. The owner confirms the version and cuts the tag. Draft notes are `RELE
 
 - The front door is the internal account of TB80: modules, naming, the `.tbk` container, resources, objects, OpenScript, paint, the password mechanism, the 16 October corrections, runtimes, and the live stops. Each layout claim is tied to a function and offset, or marked unverified. Lines taken from the project notes say so.
 - `reference/worldview-v1.0.0r5/` is the tbworldview tree at tag `v1.0.0r5`, sources and PDFs included.
+- `LICENSE` is the CC BY 4.0 legal text. Attribution is to the squirelworks project. Third-party sources keep their own rights.
 - The previous front door (`record/`, `trail/`, `manual/`, `research/`, `maps/`, `rename/`, `repair/`, `cipher/`, `editions/`, and the old root and archive READMEs) now lives under `archive/prior/`. Viewers, sheets, and the numbered trail stay under `archive/`. `archive/README.md` is the guide to that tree.
 - Paths in older changelog entries still use the pre-move layout.
 

@@ -14,6 +14,8 @@ NE segment `0x82` and Ghidra base `1408` are the same segment under `0x1000 + (N
 
 The user-facing introduction stays in [tbworldview](https://github.com/squirelworks/tbworldview). This repository links to it once, from the README.
 
+The documentation is CC BY 4.0. Attribution is to the squirelworks project. The legal text is `LICENSE`. Third-party sources credited in the docs keep their own rights.
+
 ## What moved
 
 The previous front door is `archive/prior/`: `record/`, `trail/`, `manual/`, `research/`, `maps/`, `rename/`, `repair/`, `cipher/`, `editions/`, and the old root and archive READMEs. Viewers, sheets, the numbered trail, and the early notes stay where they were, under `archive/`. Nothing was deleted. `archive/README.md` is the guide.

@@ -31,3 +31,7 @@ The TBWorldview package at tag `v1.0.0r5` is [reference/](reference/). Earlier n
 - [11.5 export](docs/tbkx.md) — the TBX folder and the `.tbkx` zip
 - [Derived indexes](docs/derived.md) — the collapsed-forwarder sheet
 - [Open questions](docs/open-questions.md)
+
+## License
+
+This documentation is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution is to the squirelworks project. Third-party sources are credited in the docs and keep their own rights. The legal text is [LICENSE](LICENSE).
