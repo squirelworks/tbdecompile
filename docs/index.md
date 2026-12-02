@@ -21,6 +21,7 @@ The public pages. Source folders are linked, not copied.
 - [Paint](paint.md)
 - [OpenScript](openscript.md)
 - [OpenScript reference](openscript-reference.md) — handler form, keywords, compile, expressions
+- [Reader digest](openscript-reader-digest.md) — condensed `tb80r` scripts. Names are in [handlers.tsv](openscript/handlers.tsv)
 - [System books](system-books.md)
 - [Property ids](property-ids.md)
 - [Password](password.md) — mechanism only

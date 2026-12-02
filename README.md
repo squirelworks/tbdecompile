@@ -34,6 +34,7 @@ The organised index is [docs/index.md](docs/index.md). The sheet-by-sheet timeli
 - [Derived indexes](docs/derived.md) — the collapsed-forwarder sheet
 - [Open questions](docs/open-questions.md)
 - [OpenScript reference](docs/openscript-reference.md) — handler form, the keyword bytes, compile and expand
+- [Reader digest](docs/openscript-reader-digest.md) — the `tb80r` scripts, condensed
 - [Research gaps](docs/appendix-research-gaps.md) — what is still open, by subsystem
 
 ## License

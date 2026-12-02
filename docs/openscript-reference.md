@@ -1,6 +1,6 @@
 # OpenScript reference
 
-**Verified from project notes.** This page is the language as the notes and one expanded system-book extract describe it. The extract is `archive/trail/tbwp0003/tb80r_polished.txt`. It is vendor-authored text from a system book. This page quotes only the shapes of the language. It does not copy the extract.
+**Verified from project notes.** This page is the language as the notes describe it: where a script sits, how the bytes expand, and how an expression runs. The expanded Reader text is condensed in [Reader digest](openscript-reader-digest.md). That digest does not copy `archive/trail/tbwp0003/tb80r_polished.txt`.
 
 The byte layout and the function offsets are also in [OpenScript](openscript.md).
 
@@ -81,7 +81,7 @@ end
 
 ## System books
 
-**Verified from project notes.** A `.sbk` is the same container as a `.tbk`. `tb80r.sbk` stores handlers with the `to handle` prefix compressed, so a search for the plain words finds nothing and the expander still yields handlers. The polished file is that expansion. Evidence: `archive/prior/record/15-system-books.md` and the extract path above.
+**Verified from project notes.** A `.sbk` is the same container as a `.tbk`. `tb80r.sbk` stores handlers with the `to handle` prefix compressed, so a search for the plain words finds nothing and the expander still yields handlers. The expanded text and its handler index are the [Reader digest](openscript-reader-digest.md). Evidence for the compression: `archive/trail/tbwp0003/tb80r_compression.md`.
 
 **Unverified** as a role list. The extract's opening handlers deal with application enter, a log file, and window enablement. That is not a catalogue of the book. `tb80anm.sbk` and `tb80hyp.sbk` are the other Instructor system books named in the module notes. Their handler text is not this extract.
 

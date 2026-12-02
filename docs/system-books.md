@@ -6,7 +6,7 @@
 
 **Verified from project notes.** The changelog names three Instructor system books that are a stub in the 11.5 tree, and names `TB80ANM.SBK` and `TB80R.SBK` at `a613`. Evidence: the v0.0.10 and v0.0.10r5 lines in `CHANGELOG.md`.
 
-**Verified from project notes.** `tb80r.sbk` holds compressed handlers. A search for the plain words `to handle` finds none. The expander still yields handlers, because the prefix is keyword bytes. The expanded text is `archive/trail/tbwp0003/tb80r_polished.txt`. That file is vendor-authored. [OpenScript reference](openscript-reference.md) quotes only the language shapes.
+**Verified from project notes.** `tb80r.sbk` holds compressed handlers. A search for the plain words `to handle` finds none. The expander still yields handlers, because the prefix is keyword bytes. The expanded text is `archive/trail/tbwp0003/tb80r_polished.txt`. That file is vendor-authored and was not copied. The condensed account is [Reader digest](openscript-reader-digest.md).
 
 **Unverified.** What those handlers do when a lesson is running has not been traced as a call log. The opening of the extract is application enter, a log file, and window enablement. That sample is not the book's contract.
 
