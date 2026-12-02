@@ -1,8 +1,18 @@
 # Reader OpenScript digest
 
-**Verified.** This page condenses `archive/trail/tbwp0003/tb80r_polished.txt`. That file was not edited. Counts below come from `python3 docs/openscript/inventory.py`, which prints `declarations 10039 unique 796 pages 57 banners 62`. The name list is [handlers.tsv](openscript/handlers.tsv). Pages the script calls are [pages.tsv](openscript/pages.tsv). Section banners are [sections.tsv](openscript/sections.tsv).
+**Verified.** This page is the index of the Reader extract `archive/trail/tbwp0003/tb80r_polished.txt`. That file was not edited and is not copied here. The byte encoding is [OpenScript](openscript.md) and [OpenScript reference](openscript-reference.md).
 
-The byte encoding of a handler is [OpenScript](openscript.md) and [OpenScript reference](openscript-reference.md). This page is only the expanded Reader text.
+| Piece | What it holds |
+|---|---|
+| [How the scripts run](openscript/reader-runtime.md) | The shared machinery: page calls, enter, navigation, dialogs, properties, DLLs, syntax. |
+| [Handler catalog](openscript/reader-catalog.md) | Every distinct body, one line each. Identical copies are not repeated. |
+| [handlers.tsv](openscript/handlers.tsv) | Every name, declaration count, and first line. |
+| [pages.tsv](openscript/pages.tsv) | Pages this book calls with `of page "…"`. |
+| [sections.tsv](openscript/sections.tsv) | The `--****` banners. |
+| [reader-properties.tsv](openscript/reader-properties.tsv) | `property of object` pairs. |
+| [reader-dll.tsv](openscript/reader-dll.tsv) | `linkdll` libraries and the functions they declare. |
+
+`python3 docs/openscript/inventory.py` writes the three name, page, and banner tables. `python3 docs/openscript/catalog.py` writes the catalog, the property table, and the DLL table.
 
 ## What the extract is
 
@@ -20,28 +30,27 @@ The byte encoding of a handler is [OpenScript](openscript.md) and [OpenScript re
 | `to handle` | 1858 | A command or event handler. |
 | `to set` | 247 | A property setter. |
 
-796 unique names. The same name is declared many times. `ASYM_ObjectCenter` is the high count, 52 lines, first at line 58430 in [handlers.tsv](openscript/handlers.tsv). **Unverified** that those copies are byte-identical. The section banners repeat the same titles (62 distinct titles, hundreds of copies), which fits one script stored on many objects.
+796 unique names. The same name is declared many times. `ASYM_ObjectCenter` is the high count, 52 declaration lines, first at line 58430 in [handlers.tsv](openscript/handlers.tsv). `python3 docs/openscript/catalog.py` keeps one line per distinct body and reports 1052 of those. 170 names have more than one distinct body. `buttonClick` has 19. Identical copies are not listed twice. The section banners repeat (62 distinct titles), which fits one page script stored on many objects.
 
-## Handlers by role
+## Where a name lives
 
 **Verified.** A call `of page "Name" of self` is how one page of this system book reaches another. 57 page names, tally in [pages.tsv](openscript/pages.tsv). The highest are `Path Manager` (1035), `Object Management` (456), `String Management` (441), `data manipulation` (288), `System Info` (253).
 
-**Verified.** Banners of the form `--**** TITLE` label the same work. They repeat because the script is repeated. Distinct titles are in [sections.tsv](openscript/sections.tsv). The title is the role. A one-line purpose below is the title itself, not a trace of the body.
+**Verified.** Banners of the form `--**** TITLE` label the same work and are repeated because the page script is repeated. Distinct titles are [sections.tsv](openscript/sections.tsv). The title is the role label in the file. What each body does is the [catalog](openscript/reader-catalog.md), not this table.
 
-| Role, from the banner or the page name | What the scripts are for | Where to start |
-|---|---|---|
-| System message handlers | `enterApplication`, `enterBook`, `enterPage`, `leavePage`, `buttonClick`, `keyDown`, `sized` | `enterApplication` at line 39719. Event names and counts are in [handlers.tsv](openscript/handlers.tsv). `buttonClick` has 32 declaration lines, first at 5072. |
-| Navigation Management | Next, previous, first, and last navigable page | Page name in [pages.tsv](openscript/pages.tsv). `go to page "…"` does not occur. See Idioms. |
-| Modal dialogs, message box, popup page, popup menu | `asym_ask`, `asym_request`, `ASYM_MessageBox`, `ASYM_PopupPage` | `asym_ask` at line 73947. |
-| Path, file, extension | Path and file helpers, forwarded to `File Management` or `Path Manager` | `ASYM_GetFileDate` at line 73969. |
-| String, data, date, sorting | Text and list helpers | Banner `STRING MANAGEMENT`. |
-| Clip, media, slider | Clip control and slider get/set | `sliderMax` at line 45238. |
-| Logging, bookmarks, CMS | Session log and one CMS enter handler | `_CMS_EnterApplication` at line 2. `CMS STUFF` is a banner. |
-| Test item response, score, feedback, reset | Question widgets inside the Reader, not a course | Banners `TEST ITEM RESPONSE`, `TEST ITEM SCORE`, `TEST ITEM FEEDBACK`. |
-| Hyperlink, glossary, help, RTF help | Jumps and help popups | Banners `HYPERLINK MANAGEMENT`, `HELP`, `RTF Help Popup`. |
-| Cursor, clipboard, printing, windows | GDI and window helpers, `linkdll` | Lines 63–69. |
-| LMS, INET, HTTP | LMS and network wrappers | Page `LMS Support`, banner `INET WRAPPERS`. |
-| Initialization, viewer, task switch, error | Startup, viewer container, errors | Banners `INITIALIZATION`, `VIEWER MANAGEMENT`, `GENERIC ERROR`. |
+| Banner or page | Start here |
+|---|---|
+| System message handlers | `enterApplication` at line 39719. [How the scripts run](openscript/reader-runtime.md). |
+| Navigation Management | `_ASYM_NextNavigablePage` at line 94930. |
+| Modal dialogs, message box, popup page | `buttonClick` at line 5072, `_asym_ask_request` at line 30461. |
+| Path Manager, File Management | `ASYM_GetFileDate` at line 73969. |
+| String, data, date, sorting | Banner `STRING MANAGEMENT`. |
+| Clip, media, slider | `sliderMax` at line 45238. |
+| Logging, bookmarks, CMS | `_CMS_EnterApplication` at line 2. |
+| Test item response, score, feedback, reset | `enterPage` at line 40122 sends `_ASYM_ResetPgWidgets`. |
+| Hyperlink, glossary, help | Banners `HYPERLINK MANAGEMENT`, `HELP`, `RTF Help Popup`. |
+| Task switch, cursor, clipboard | `disableTaskSwitching` at line 56. |
+| LMS, INET, HTTP | Page `LMS Support`, banner `INET WRAPPERS`. |
 
 **Unverified** as a complete catalogue. A name that is only in [handlers.tsv](openscript/handlers.tsv) and not in the table above is still a handler in the file. Its purpose is the name, until the body is read.
 

@@ -1,6 +1,6 @@
 # OpenScript reference
 
-**Verified from project notes.** This page is the language as the notes describe it: where a script sits, how the bytes expand, and how an expression runs. The expanded Reader text is condensed in [Reader digest](openscript-reader-digest.md). That digest does not copy `archive/trail/tbwp0003/tb80r_polished.txt`.
+**Verified from project notes.** This page is the language as the notes describe it: where a script sits, how the bytes expand, and how an expression runs. The expanded Reader text is indexed in [Reader digest](openscript-reader-digest.md). Every distinct body is one line in [the catalog](openscript/reader-catalog.md). The extract is not copied.
 
 The byte layout and the function offsets are also in [OpenScript](openscript.md).
 
