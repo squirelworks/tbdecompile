@@ -1,0 +1,42 @@
+# Index
+
+The public pages. Source folders are linked, not copied.
+
+## Engine
+
+- [Overview](overview.md)
+- [Modules](modules.md)
+- [Segments](segments.md) — NE number to Ghidra base. The full rows are `archive/prior/maps/`
+- [Call graph](call-graph.md)
+- [Runtimes](runtimes.md)
+- [SoftICE](softice.md)
+
+## File and objects
+
+- [Book file](tbk.md)
+- [Records](records.md)
+- [Resources](resources.md)
+- [Objects](objects.md)
+- [Graphics records](graphics-records.md) — reader level, then author level
+- [Paint](paint.md)
+- [OpenScript](openscript.md)
+- [Password](password.md) — mechanism only
+- [11.5 export](tbkx.md)
+
+## Names and history
+
+- [Naming](naming.md) — confirmed rows
+- [Naming tables](naming-index.md) — the TSV files are the full tables
+- [Sheet timeline](timeline/README.md) — one short page per `tbwp` folder
+- [16 October note](consolidated-20261016.md)
+- [Derived indexes](derived.md)
+- [Glossary](glossary.md)
+- [Open questions](open-questions.md)
+
+## Where the sources sit
+
+- [reference/](../reference/) — the tbworldview tag, with course names and WV-049/WV-050 redacted
+- [archive/](../archive/) — earlier notes. Not the public account, and not covered by the documentation licence
+- [Owner-decision paths](owner-decision-paths.md) — archive files that still name course material
+
+A statement on these pages is **Verified** when it names a function and an offset, or when it points at the file that does. It is **Unverified** when that file does not name the instruction.

@@ -16,6 +16,8 @@ The TBWorldview package at tag `v1.0.0r5` is [reference/](reference/). Earlier n
 
 ## Pages
 
+The organised index is [docs/index.md](docs/index.md). The sheet-by-sheet timeline is [docs/timeline/README.md](docs/timeline/README.md).
+
 - [Overview](docs/overview.md) — TB80, and how a listing address is formed
 - [Modules](docs/modules.md) — process, book server, compiler, drawing, media
 - [Naming](docs/naming.md) — confirmed renames, with the candidate lists linked
