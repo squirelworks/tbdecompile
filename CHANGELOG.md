@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.1.0 — 2026-12-02
+
+Proposed. The owner confirms the version and cuts the tag. Draft notes are `RELEASE_NOTES_v0.1.0.md`. The version string is this heading.
+
+- The front door is a short internal account of TB80: modules, the `.tbk` container, resources, objects, OpenScript, paint, and runtimes. Each layout claim is tied to a function and offset, or marked unverified.
+- The previous front door (`record/`, `trail/`, `manual/`, `research/`, `maps/`, `rename/`, `repair/`, `cipher/`, `editions/`, and the old root and archive READMEs) now lives under `archive/prior/`. Viewers, sheets, and the numbered trail stay under `archive/`. `archive/README.md` is the guide to that tree.
+- Paths in older changelog entries still use the pre-move layout.
+
 ## v0.0.11r1 — 2026-10-27
 
 - Chapter 9. Foollege and Foolcollege are the same layer. Foollege holds the students. It is not a second program, and it is not a running server. The v0.0.11 PDF still has the old sentence.
