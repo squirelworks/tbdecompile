@@ -6,7 +6,11 @@ Draft. The version string lives in the `v0.1.0` heading of `CHANGELOG.md`. The o
 
 The first structured account of how the TB80 binaries work, written from the decompile notes already in the repository. The pages are the repository README and `docs/`.
 
-A reader can follow the module map, the `.tbk` container, resource directories, live objects, OpenScript bytes, the paint handoff, and the launch path. A line is marked verified when a note names the function and the offset. A line is marked unverified when the notes do not, or when two notes disagree.
+A reader can follow the module map, the confirmed renames, the `.tbk` container, resource directories, live objects, OpenScript bytes, reader-level paint and the author create path, the password mechanism, the 16 October corrections, and the launch path. A line is marked verified when a note names the function and the offset. A line marked from project notes was checked against the archive where a matching sheet exists. A line is marked unverified when the notes do not name the instruction, or when two notes disagree.
+
+`reference/worldview-v1.0.0r5/` is the tbworldview package at tag `v1.0.0r5`.
+
+NE segment `0x82` and Ghidra base `1408` are the same segment under `0x1000 + (NE − 1) × 8`. The arc painter at segment `0x7B` is not the same base as `FUN_10a0_0558`. The on-disk kind-`0400` count at `+0x1A` has no named load. `CDBSENDCREATE` is ordinal 51 at `12c8:00BC` in `archive/trail/tbwp0025/`; a later packet called that offset unknown, and the sheet names it.
 
 The user-facing introduction stays in [tbworldview](https://github.com/squirelworks/tbworldview). This repository links to it once, from the README.
 
@@ -35,4 +39,4 @@ Reader and Author paint and hit-testing offsets are unpublished. `docs/open-ques
 
 ## Not in this text
 
-Course pages, password recovery, emulator images, and session dumps stay in the archive. The new pages do not link to them. The pull request lists the paths for an owner decision. They were not deleted.
+Course pages, password-recovery tooling, ciphertext from named books, emulator images, and session dumps stay in the archive. The password chapter is the mechanism only. The new pages do not link to the recovery files. The pull request lists those paths for an owner decision. They were not deleted.

@@ -10,18 +10,24 @@ This repository is the internal account: the modules, the book file, and the fun
 
 **Unverified.** The notes do not name that instruction, or two notes disagree. The line stays, and it is marked.
 
-Listing addresses are Ghidra bases from the load described in [Overview](docs/overview.md). `FUN_1028_218a` is base `1028`, offset `218A`.
+Listing addresses are Ghidra bases from the load described in [Overview](docs/overview.md). `FUN_1028_218a` is base `1028`, offset `218A`. A line marked **from project notes** is taken from the owner's notes and checked against [archive/](archive/) where a matching sheet or chapter exists.
 
-Earlier notes, viewers, and runtimes are under [archive/](archive/). They are not a second copy of this write-up. Release history is [CHANGELOG.md](CHANGELOG.md).
+The TBWorldview package at tag `v1.0.0r5` is [reference/](reference/). Earlier notes, viewers, and the previous statement are [archive/](archive/). Release history is [CHANGELOG.md](CHANGELOG.md).
 
 ## Pages
 
-- [Overview](docs/overview.md) — the TB80 module map, and how a listing address is formed
+- [Overview](docs/overview.md) — TB80, and how a listing address is formed
+- [Modules](docs/modules.md) — process, book server, compiler, drawing, media
+- [Naming](docs/naming.md) — confirmed renames, with the candidate lists linked
 - [Book file](docs/tbk.md) — the `.tbk` container and the open path that was stepped
 - [Resources](docs/resources.md) — type directories, script resources, stored bitmaps
 - [Objects](docs/objects.md) — pages, backgrounds, fields, buttons, bounds
 - [OpenScript](docs/openscript.md) — where a script lives, how the bytes expand, what runs it
-- [Paint](docs/paint.md) — the paint handoff and the painters
+- [Paint](docs/paint.md) — reader-level painters, then the author create path
+- [Password](docs/password.md) — where the cipher lives, and the adders
+- [16 October note](docs/consolidated-20261016.md) — author-only create, the WDW traces, file open
 - [Runtimes](docs/runtimes.md) — launch, the shell, the book server
+- [SoftICE](docs/softice.md) — live stops and the painters they confirmed
+- [11.5 export](docs/tbkx.md) — the TBX folder and the `.tbkx` zip
 - [Derived indexes](docs/derived.md) — the collapsed-forwarder sheet
 - [Open questions](docs/open-questions.md)
