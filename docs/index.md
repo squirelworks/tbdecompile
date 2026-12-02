@@ -10,11 +10,14 @@ The public pages. Source folders are linked, not copied.
 - [Call graph](call-graph.md)
 - [Runtimes](runtimes.md)
 - [SoftICE](softice.md)
+- [Tooling](tooling.md) — Ghidra bases, SoftICE commands, Bochs commands
 
 ## File and objects
 
 - [Book file](tbk.md)
+- [Book-open call chain](open-chain.md) — the stepped read. Author create is not this chain
 - [Records](records.md)
+- [Object fields](object-fields.md)
 - [Resources](resources.md)
 - [Objects](objects.md)
 - [Graphics records](graphics-records.md) — reader level, then author level

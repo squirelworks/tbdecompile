@@ -53,3 +53,5 @@
 **Unverified:** `FUN_1008_0438` as the function that reads the bitmap bytes. The function the 21 October note says copies those bytes is `FUN_1118_0820`.
 
 **Unverified:** calling `FUN_1028_2e76` a lock. The 14 October note says it opens the resource. The same function is paired with `OBJUNLOCK` on the way out. The body of `FUN_1028_2e76` is not quoted.
+
+**Verified from project notes.** `TB80BMP` ordinal 3 reads a DIB. `Lz77Expand` in that module is `FUN_1000_0031`. **Unverified** that `FUN_1118_0820` calls it. An id already stored in the book is resolved by `FUN_1028_218a` in BAS, not by a scan of the file for `BM`. The palette select after the copy is not named.

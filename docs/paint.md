@@ -4,7 +4,7 @@
 
 ## Reader level
 
-**Unverified.** From project notes, cross-checked against `archive/prior/record/05-graphics.md` and the SoftICE print. The reader-painter table is the section Reader painters. Author level is only the create path. An earlier draft put the painter table after the author heading.
+**Unverified.** From project notes, cross-checked against `archive/prior/record/05-graphics.md` and the SoftICE print. The reader-painter table is the section Reader painters. Author level is only the create path. An earlier draft put the painter table after the author heading and marked these paragraphs "Verify, and it holds" or "From project notes" without the label used on the rest of the page.
 
 **Verified from project notes.** The project note names polygon painting as TB80BAS segment `0x82`, `PaintPolygon` at offset `0x376` (`FUN_1408_0376`). The listing rule is `0x1000 + (NE − 1) × 8`. NE segment `0x82` is 130 decimal, and `(130 − 1) × 8 + 0x1000 = 0x1408`. Segment `0x82` and Ghidra base `1408` are that one segment. `FUN_1408_0376` copies the count at object `+0x30` and the point-array pointer at `+0x32`, then calls `GDI!POLYGON`.
 

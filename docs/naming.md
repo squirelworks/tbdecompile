@@ -4,7 +4,7 @@
 
 **Verified from project notes.** A later reading of the same body wins when it disagrees with the candidate. `FUN_1040_0970` is `ExpandTextCore` in the CMP list and is the byte classifier in [OpenScript](openscript.md). `FUN_1028_23ec` is only a GDI-category row in `bas_nameable.tsv`. The resource chapter reads that address as the shared extract body. See [Resources](resources.md).
 
-**Unverified.** Coverage figures in `naming_summary.md` and `toolbook_naming_progress.md` are that day's counts. They are not retallied here.
+**Verified from project notes.** Coverage figures in `naming_summary.md` and `toolbook_naming_progress.md` are that day's counts. The 17.5 percent line is pattern-nameable coverage, not confirmed names. The same summary file then prints more than one confirmed total. Those totals are not added together here. A blank Nameable cell is not zero, and the printed unique total is not a sum of the per-module column.
 
 ## TB80BAS
 

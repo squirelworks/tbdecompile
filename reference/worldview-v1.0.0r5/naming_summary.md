@@ -2,6 +2,8 @@
 
 Generated 2026-10-11. Brute-force pattern naming across decompiled modules.
 
+The 17.5 percent figure is pattern-nameable coverage, not confirmed names. The confirmed column in the first table is that morning's count. Later tables in this file print a larger confirmed total. Do not add the tables together, and do not treat a blank Nameable cell as zero. The Total row is the note's own total. It is not a sum that was rechecked from the column.
+
 ## Totals
 
 | Module | Unique | Nameable | Confirmed | Script |
