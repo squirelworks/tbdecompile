@@ -36,9 +36,12 @@ The organised index is [docs/index.md](docs/index.md). The sheet-by-sheet timeli
 - [11.5 export](docs/tbkx.md) — the TBX folder and the `.tbkx` zip
 - [Derived indexes](docs/derived.md) — the collapsed-forwarder sheet
 - [Open questions](docs/open-questions.md)
+- [OpenScript reference](docs/openscript-reference.md) — handler form, the keyword bytes, compile and expand
+- [Reader digest](docs/openscript-reader-digest.md) — the `tb80r` scripts, condensed
+- [Research gaps](docs/appendix-research-gaps.md) — what is still open, by subsystem
 
 ## License
 
-The new documentation is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): this README, [docs/](docs/), and the index we wrote in [reference/](reference/). Attribution is to the squirelworks project. The legal text is [LICENSE](LICENSE).
+The new documentation is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): this README, [docs/](docs/), and the index we wrote in [reference/](reference/). Attribution is to the squirelworks project. The legal text is [LICENSE](LICENSE). What that text covers is [NOTICE](NOTICE).
 
 `archive/` is not covered by this licence. Third-party material and course-derived extracts, including files kept under `reference/` that came from elsewhere, keep their own rights. Those sources are credited where the docs use them.

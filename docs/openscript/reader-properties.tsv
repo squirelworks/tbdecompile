@@ -1,0 +1,95 @@
+property	object	lines
+validClip	self	154
+name	self	153
+object	target	92
+ASYM_WID_QType	target	89
+_sliderPos	target	62
+parent	target	54
+checked	target	50
+stepDist	self	46
+sliderPos	target	45
+isPlayable	self	45
+_trackPosition	target	40
+_thumbWidth	target	38
+_thumbPosition	target	36
+_sliderRatio	target	34
+ASYM_ToolTip	target	32
+_sliderMax	target	32
+_sliderMin	target	32
+clipSpec	self	32
+name	this book	30
+caption	mainWindow	30
+object	self	30
+borderStyle	target	29
+checkedGraphic	target	28
+whatStage	self	26
+ASYM_ModalState	this book	24
+normalGraphic	target	22
+clipspec	self	22
+parent	self	21
+_swapped	target	21
+captionBar	mainWindow	20
+borderStyle	mainWindow	20
+matColor	mainWindow	20
+errorMsg	self	20
+objects	self	19
+ASYM_PopGlossaryStyle	this book	19
+ASYM_WID_ClipLoop	self	19
+clientHandle	mainWindow	16
+exclude	target	12
+revertFocus	target	12
+size	self	12
+pageCount	this book	11
+i	this book	11
+CDMediaPath	this book	11
+ASYM_BookSysBooks	target	11
+ASYMI_UseRollover	target	11
+ASYM_LogDestination	this book	10
+AutoGlossary	self	10
+state	mainWindow	10
+ASYM_AutoBookMarks	this book	10
+ASYM_IsScored	this book	10
+preLoadMedia	self	9
+customSize	self	8
+_onLine	target	8
+INFO_AuthorName	target	8
+windowHandle	mainWindow	7
+_online	target	7
+autoShowMedia	self	7
+parent	mainWindow	6
+ASYM_Tooltip	target	6
+enabled	target	6
+tbk_wid_type	target	6
+ASYMI_AutoSize	target	6
+caption	target	6
+captionPosition	target	6
+ASYM_WID_ClipWait	self	6
+lastX	self	6
+name	target	5
+ASYM_AutoGlossary	this book	5
+ASYM_AutoHotwords	this book	5
+bounds	self	5
+autoPlayMedia	self	5
+autoCloseMedia	self	5
+returnValue	self	4
+currentPage	mainWindow	4
+oldb	target	4
+oldObj	self	3
+Info_Title	this book	2
+ASYM_GlossaryName	this book	2
+ASYM_AutoBookmarks	this book	2
+oldb	self	2
+eatsEnter	target	2
+excludeDefault	target	2
+bounds	target	2
+escape	target	1
+help	target	1
+HDMediaPath	this book	1
+ASYMI_EmailLogList	this book	1
+pages	self	1
+lastStatus	self	1
+script	this book	1
+helpTopicOrID	self	1
+size	this book	1
+text	self	1
+borderStyle	self	1

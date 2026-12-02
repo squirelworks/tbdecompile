@@ -1,7 +1,7 @@
 # TBWorldview
 
 Written record of the ToolBook 8 reverse-engineering work.
-The books are a course set that ran in Click2learn ToolBook II 8.1 shells.
+The books are a training course set that ran in Click2learn ToolBook II 8.1 shells.
 The engine is the 16-bit Asymetrix runtime `TB80RTM`.
 
 This repository is the notes. It does not contain the ToolBook binaries, the course books, or the reader source.
@@ -26,7 +26,7 @@ This repository is the notes. It does not contain the ToolBook binaries, the cou
 - `OpenScript/` — bytecode decoder notes
 - `SoftICE/` — dynamic analysis
 - `Runtimes/` — clean-room reader status
-- `SME/` — the ToolBook 11.5 `.TBKX` export and Knowledge Base notes, from correspondence with Denny Dedmore (https://dennydedmore.com/toolbook/knowledgebase/kb/)
+- `SME/` — the ToolBook 11.5 `.TBKX` export and Knowledge Base notes, from correspondence with a contributor
 - `Worldview/` — the ledger, the reader notes, the Win16 tangent, and who used ToolBook. The current ledger is `v1.0.0r5`. The printable binder is still the `v1.0.0r4` PDF.
 
 ## Related repositories
