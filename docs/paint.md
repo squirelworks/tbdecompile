@@ -28,9 +28,9 @@
 
 **Unverified.** Two notes describe the shell's paint case. This page does not merge them into one call list.
 
-The paint-path note says `WM_PAINT` calls `CLIENTTOPAGE`, then BAS ordinal 26, `CDBPAINTCLIENT`.
+**Verified.** The paint-path note says `WM_PAINT` calls `CLIENTTOPAGE`, then BAS ordinal 26, `CDBPAINTCLIENT`.
 
-The export note for `EGYPTCLIENTWNDPROC` says message `0x0F` is paint, and that the case calls `FUN_1070_0be0`, or `GETUPDATERECT`, or `FUN_1060_0dca`, from the flags at the window struct `+0x124` and `+0x126`. Message `0x14` returns 1, so the default background erase does not run. The entry offset of `EGYPTCLIENTWNDPROC` is not copied here.
+**Verified.** The export note for `EGYPTCLIENTWNDPROC` says message `0x0F` is paint, and that the case calls `FUN_1070_0be0`, or `GETUPDATERECT`, or `FUN_1060_0dca`, from the flags at the window struct `+0x124` and `+0x126`. Message `0x14` returns 1, so the default background erase does not run. The entry offset of `EGYPTCLIENTWNDPROC` is not copied here.
 
 ## Painters
 
@@ -43,7 +43,7 @@ The export note for `EGYPTCLIENTWNDPROC` says message `0x0F` is paint, and that 
 | `PaintEllipse` | `1230:2F1C` | ellipse |
 | `PaintRoundRect` | `1230:2278` | round rect |
 
-`SetPointArray` is `FUN_1408_00d8` (`1408:00D8`), property `0x4050`. It stores the count at `+0x30`, allocates `count * 4` with `OBJNEWNEAR` into `+0x32`, and copies the points.
+**Verified.** `SetPointArray` is `FUN_1408_00d8` (`1408:00D8`), property `0x4050`. It stores the count at `+0x30`, allocates `count * 4` with `OBJNEWNEAR` into `+0x32`, and copies the points.
 
 **Verified.** `FUN_1058_2ae4` (`1058:2AE4`) registers the draw segment for three classes. Bounds for all three are `+0x0F`, `+0x11`, `+0x13`, `+0x15`.
 
@@ -53,9 +53,9 @@ The export note for `EGYPTCLIENTWNDPROC` says message `0x0F` is paint, and that 
 | `0xC`, ellipse | `0x13d8` | `0x28` | `FUN_13d8_0066`, `ELLIPSE` |
 | `0xD`, rounded rectangle | `0x13e0` | `0x2C` | `FUN_13e0_015a`, `ROUNDRECT`. Radii at `+0x28` and `+0x2A`. |
 
-An arc traced live is type `0x11`, with bounds at `+0x0F`. The graphics note puts its painter in BAS segment `0x7B` and does not name the function inside that segment.
+**Verified.** An arc traced live is type `0x11`, with bounds at `+0x0F`. The graphics note puts its painter in BAS segment `0x7B` and does not name the function inside that segment.
 
-Twip scaling is `FUN_1008_01dd` (`1008:01DD`). See [Objects](objects.md).
+**Verified.** Twip scaling is `FUN_1008_01dd` (`1008:01DD`). See [Objects](objects.md).
 
 ## Pattern, stroke, fill
 

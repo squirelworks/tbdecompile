@@ -6,19 +6,19 @@
 
 `TB80RUN` starts `TB80NET.EXE` with the book on the command line. **Unverified** as an instruction offset: the runtime notes state that spawn and do not quote it.
 
-`TB80NET.EXE` is a 16-bit New Executable. It is the network provider (zlib, `TBKNET3WNDPROC`, `TBK.INI`, window class `TbkNet3TB80`). Page records are read in BAS.
+**Unverified.** `TB80NET.EXE` is a 16-bit New Executable. It is the network provider (zlib, `TBKNET3WNDPROC`, `TBK.INI`, window class `TbkNet3TB80`). Page records are read in BAS.
 
-`TB80RTM.EXE` is the 16-bit shell. Window classes the notes list: `TBKMain`, `TBKClient`, `TBKChildWindow`, `TBKReserved_1`, `SchedulerWndTB80`. A lesson click arrives on `TBKClient`. Paint leaves the shell at `CLIENTTOPAGE` and BAS ordinal 26. See [Paint](paint.md).
+**Verified.** `TB80RTM.EXE` is the 16-bit shell. Window classes the notes list: `TBKMain`, `TBKClient`, `TBKChildWindow`, `TBKReserved_1`, `SchedulerWndTB80`. A lesson click arrives on `TBKClient`. Paint leaves the shell at `CLIENTTOPAGE` and BAS ordinal 26. See [Paint](paint.md).
 
-`TB80MAIN.EXE` is a 32-bit stub. It calls `TB80RMT` `CreateRemoteCallServer` and pumps keys. The book engine is `TB80BAS`.
+**Unverified.** `TB80MAIN.EXE` is a 32-bit stub. It calls `TB80RMT` `CreateRemoteCallServer` and pumps keys. The book engine is `TB80BAS`.
 
-`tbload.exe` finds `ZZZTBKBOOKLOC` through `MINSTB32` (`FUN_00405460` in the runtime notes; the handoff is `FUN_00406a70` at `00406aa1`). See [Book file](tbk.md).
+**Verified.** `tbload.exe` finds `ZZZTBKBOOKLOC` through `MINSTB32` (`FUN_00405460` in the runtime notes; the handoff is `FUN_00406a70` at `00406aa1`). See [Book file](tbk.md).
 
-`TB80W32.DLL` and `TB80W16.DLL` are the thunk halves. W16 is also the `DoCmd*` bus (`DoCmdDraw`, `DoCmdMouseDown`). `TBFILE32.DLL` supplies long filenames to the 16-bit engine.
+**Unverified.** `TB80W32.DLL` and `TB80W16.DLL` are the thunk halves. W16 is also the `DoCmd*` bus (`DoCmdDraw`, `DoCmdMouseDown`). `TBFILE32.DLL` supplies long filenames to the 16-bit engine.
 
 ## Book server
 
-`TB80BAS.DLL` is the 16-bit book server. Ordinals used in these pages:
+**Unverified.** `TB80BAS.DLL` is the 16-bit book server. Ordinals used in these pages:
 
 | Export | Ordinal | Where |
 |---|---|---|
@@ -30,7 +30,7 @@
 | `CDBSENDCREATE` | 51, `12c8:00BC` | Author create and rewrite. |
 | `TBXEXECSCRIPT` | 405, `1268:060C` | Script export. Body unread. See [OpenScript](openscript.md). |
 
-`CDB*` is the book API other modules link. `OBJ*` is the object file and object memory inside BAS. Both are bodies. Outside BAS, the modules whose import table names `TB80BAS` are RTM, CMP, NET, and FLT.
+**Unverified.** `CDB*` is the book API other modules link. `OBJ*` is the object file and object memory inside BAS. Both are bodies. Outside BAS, the modules whose import table names `TB80BAS` are RTM, CMP, NET, and FLT.
 
 ## Neighbours
 
@@ -46,6 +46,6 @@
 | `TB80VBX.DLL` | VBX host. BAS loads it from `VBXINIT`. |
 | `TB80RCR.DLL` | Button faces and bevels: `BMRDRAWBUTTON`, `BMRDRAWBEVEL`, `BMRDRAWSHADOW1`, `BMRDRAWSHADOW2`, `BMRDRAWSTATUSBAR`. Init does not open a book. |
 
-`linkDLL` libraries add commands when a handler links them. This page does not list them.
+**Unverified.** `linkDLL` libraries add commands when a handler links them. This page does not list them.
 
 **Verified.** Author executables `TB80EDT.DLL` and `TB80.EXE` were not in the image set the notes used. The BAS exports `CDBEDITBOOK`, `CDBVIEWBOOK`, `CDBISVIEWERINGENERICEDITMODE`, and `TBXAUTHORMODE` are present. `CDBSENDCREATE` (`12c8:00BC`, ordinal 51) is the author create path that was read.

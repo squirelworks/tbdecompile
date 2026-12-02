@@ -2,7 +2,7 @@
 
 **Unverified.** Recorded from version resources and export names on the unpacked TB80 images, then checked against the later runtime notes. Segment counts and the NE-to-listing crosswalk stay in [archive/prior/maps/](../archive/prior/maps/). Per-DLL rename folders are in [reference/worldview-v1.0.0r5/Modules/](../reference/worldview-v1.0.0r5/Modules/).
 
-`TB80BAS.DLL` is a 16-bit New Executable. The listing base is `0x1000 + (NE segment − 1) × 8`. See [Overview](overview.md).
+**Verified.** `TB80BAS.DLL` is a 16-bit New Executable. The listing base is `0x1000 + (NE segment − 1) × 8`. See [Overview](overview.md).
 
 ## Process
 
@@ -18,11 +18,11 @@
 | `TB80F32L.dll` | Flat 32-bit entry and the common-dialog hook. |
 | `TBFILE32.DLL` | Long filenames for the 16-bit engine. |
 
-`TB80RMT` is the remote-call server `TB80MAIN` uses. It is not on the path that opens a book.
+**Unverified.** `TB80RMT` is the remote-call server `TB80MAIN` uses. It is not on the path that opens a book.
 
 ## Book server
 
-`TB80BAS.DLL` is the book server. The version resource calls it "ToolBook Server DLL". Ordinals used in these pages:
+**Unverified.** `TB80BAS.DLL` is the book server. The version resource calls it "ToolBook Server DLL". Ordinals used in these pages:
 
 | Export | Ordinal | Role |
 |---|---|---|
@@ -35,7 +35,7 @@
 | `CDBSENDCREATE` | 51, `12c8:00BC` | Author create and rewrite. |
 | `TBXEXECSCRIPT` | 405, `1268:060C` | Script export. Body unread. |
 
-`CDB*` and `OBJ*` are both exported bodies. Ordinals 1 through 56 are `CDB*`. Ordinal 57 is `LOCKPATTERN` (`1098:0876`). `OBJ*` in NE segment 47 (Ghidra `1170`) is allocation, lock, and the object file: `OBJNEWNEAR`, `OBJLOCK`, `OBJUNLOCK`, `OBJFILEOPEN`, `OBJGETHDRLONG`, and the rest of that set. `CDBGETVALUEEX` locks with `OBJLOCKNEAR`, calls the code pointer in the `0x76` slot, and calls `OBJUNLOCK`. The index expression is `(param_7 & 0xff) * 0x76`.
+**Verified.** `CDB*` and `OBJ*` are both exported bodies. Ordinals 1 through 56 are `CDB*`. Ordinal 57 is `LOCKPATTERN` (`1098:0876`). `OBJ*` in NE segment 47 (Ghidra `1170`) is allocation, lock, and the object file: `OBJNEWNEAR`, `OBJLOCK`, `OBJUNLOCK`, `OBJFILEOPEN`, `OBJGETHDRLONG`, and the rest of that set. `CDBGETVALUEEX` locks with `OBJLOCKNEAR`, calls the code pointer in the `0x76` slot, and calls `OBJUNLOCK`. The index expression is `(param_7 & 0xff) * 0x76`.
 
 **Unverified.** Outside BAS, the import tables that name `TB80BAS` are RTM, CMP, NET, and FLT. RTM's BAS relocations are `CDB*`, `VALUE*`, `STACK*`, `HEAP*` / `TBHEAP*`, and `RESMGR*`. The `OBJ*` name among them is `OBJBOOKVERSION`.
 
@@ -54,13 +54,13 @@
 | `TB80MM.DLL` | Notify callbacks. | `tbkmmNotify`, `imageNotify`, `mciNotify`, `timerNotify`. |
 | `TB80VBX.DLL` | VBX host. | `VBXINIT` loads the DLL and calls `GetProcAddress` for `VbxInit`. |
 
-`TB80OLE`, `TB80OCX`, and `TB80ACX` are clipboard, control, and automation. They are not the page walker.
+**Unverified.** `TB80OLE`, `TB80OCX`, and `TB80ACX` are clipboard, control, and automation. They are not the page walker.
 
-`linkDLL` libraries add commands when a handler links them. The catalog names `TBDLG`, `TBWIN`, `TBDOS`, `TBREG`, `TBDB3`, `TBPDX`, and `TBCBT`. This page does not describe what those extensions store.
+**Unverified.** `linkDLL` libraries add commands when a handler links them. The catalog names `TBDLG`, `TBWIN`, `TBDOS`, `TBREG`, `TBDB3`, `TBPDX`, and `TBCBT`. This page does not describe what those extensions store.
 
 ## System books
 
-`.sbk` is the same container as `.tbk`. A system book adds script above the book. The Asymetrix reader books named in the catalog are `tb80r.sbk` (reader script), `tb80hyp.sbk` (hyperlink and help), and `tb80anm.sbk` (path animation). They are not the engine. Later notes found compressed handlers in `tb80r.sbk` and found that the 11.5 files which reuse those three names are stubs. See the system-book chapter in [archive/prior/record/](../archive/prior/record/).
+**Unverified.** `.sbk` is the same container as `.tbk`. A system book adds script above the book. The Asymetrix reader books named in the catalog are `tb80r.sbk` (reader script), `tb80hyp.sbk` (hyperlink and help), and `tb80anm.sbk` (path animation). They are not the engine. Later notes found compressed handlers in `tb80r.sbk` and found that the 11.5 files which reuse those three names are stubs. See the system-book chapter in [archive/prior/record/](../archive/prior/record/).
 
 **Unverified.** Author binaries `TB80EDT.DLL` and `TB80.EXE` were not in the image set. BAS still exports `CDBEDITBOOK`, `CDBVIEWBOOK`, `CDBISVIEWERINGENERICEDITMODE`, and `TBXAUTHORMODE`.
 

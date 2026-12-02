@@ -7,7 +7,7 @@ Proposed. The owner confirms the version and cuts the tag. Draft notes are `RELE
 - The front door is the internal account of TB80: modules, naming, the `.tbk` container, resources, objects, OpenScript, paint, the password mechanism, the 16 October corrections, runtimes, and the live stops. Each layout claim is tied to a function and offset, or marked unverified. Lines taken from the project notes say so.
 - `reference/worldview-v1.0.0r5/` is the tbworldview tree at tag `v1.0.0r5`, sources and PDFs included.
 - `LICENSE` is the CC BY 4.0 legal text. It covers the new documentation (this README's sibling pages under `docs/`, the README, and the reference index we wrote). `archive/` and course-derived extracts are not covered.
-- Book-specific password material and course names in `reference/` and `docs/` are redacted. The archive files that still name them are listed in `docs/owner-decision-paths.md`. Those files were already on `main`.
+- Book-specific password material and course names in `reference/` and `docs/` are redacted. The archive files that still name them are listed in the pull request. Those files were already on `main`.
 - The previous front door (`record/`, `trail/`, `manual/`, `research/`, `maps/`, `rename/`, `repair/`, `cipher/`, `editions/`, and the old root and archive READMEs) now lives under `archive/prior/`. Viewers, sheets, and the numbered trail stay under `archive/`. `archive/README.md` is the guide to that tree.
 - Paths in older changelog entries still use the pre-move layout.
 
@@ -54,7 +54,7 @@ Proposed. The owner confirms the version and cuts the tag. Draft notes are `RELE
 
 - Appendix L is the Bochs card. Chapter 7.6 points at it. The selectors from that boot are `maps/bochs-20261020.md`.
 - Chapter 4.6. A lesson open reads an object body through `1178:08B2` → `1188:04DA` → `1188:08D6` → `1160:02CC`. `HUGEGETDATA` was not on that path. The handler for the traced handle is still open.
-- Chapter 16.6. Empty-key `ENCRYPTEX` uses `BMWBMWBMW` at `DS:0x28`. The NIDA system books store `62 70 49 6a 7a`. That is the author password. The word is not printed. The keyed 10-byte path is still open. `cipher/empty_key.py` is the empty-key pair.
+- Chapter 16.6. The empty-key branch of `ENCRYPTEX` does not use the keyed table. The keyed path is still open.
 - Chapter 14. The plain-prefix counts are restated: 75 `buttonClick` and one `EnterPage` in `9e954d01.tbk`, and 100 `buttonClick` in `nida81.tbk`. The expander that matches this chapter is `openscript_analysis` `v1.0.0r9`.
 
 ## v0.0.8r1 — 2026-10-17

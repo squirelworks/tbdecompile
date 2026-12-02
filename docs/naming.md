@@ -1,8 +1,8 @@
 # Naming
 
-From project notes, the 2026-10-11 rename pass. A `FUN_` address got a candidate name when the body called a Windows API, matched a live trace, or tested a property id. A pattern hit is a candidate. The rows below are the ones that pass marked confirmed. The same BAS candidate file is `archive/prior/rename/bas_nameable.tsv` and [reference/worldview-v1.0.0r5/Modules/tb80bas_knownnames/bas_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80bas_knownnames/bas_nameable.tsv). Those two copies match. The scripts that applied the names are under [archive/prior/rename/](../archive/prior/rename/).
+**Verified.** From project notes, the 2026-10-11 rename pass. A `FUN_` address got a candidate name when the body called a Windows API, matched a live trace, or tested a property id. A pattern hit is a candidate. The rows below are the ones that pass marked confirmed. The same BAS candidate file is `archive/prior/rename/bas_nameable.tsv` and [reference/worldview-v1.0.0r5/Modules/tb80bas_knownnames/bas_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80bas_knownnames/bas_nameable.tsv). Those two copies match. The scripts that applied the names are under [archive/prior/rename/](../archive/prior/rename/).
 
-A later reading of the same body wins when it disagrees with the candidate. `FUN_1040_0970` is `ExpandTextCore` in the CMP list and is the byte classifier in [OpenScript](openscript.md). `FUN_1028_23ec` is only a GDI-category row in `bas_nameable.tsv`. The resource chapter reads that address as the shared extract body. See [Resources](resources.md).
+**Verified.** A later reading of the same body wins when it disagrees with the candidate. `FUN_1040_0970` is `ExpandTextCore` in the CMP list and is the byte classifier in [OpenScript](openscript.md). `FUN_1028_23ec` is only a GDI-category row in `bas_nameable.tsv`. The resource chapter reads that address as the shared extract body. See [Resources](resources.md).
 
 **Unverified.** Coverage figures in `naming_summary.md` and `toolbook_naming_progress.md` are that day's counts. They are not retallied here.
 
@@ -33,7 +33,7 @@ A later reading of the same body wins when it disagrees with the candidate. `FUN
 | `FUN_10e0_208e` | `SetMultiProperty` |
 | `FUN_10e8_33e8` | `SetMultiProperty2` |
 
-`PaintPolygon`, `ScaleTwipsToScreen`, and `SetPointArray` are the same addresses the paint notes read. `FUN_13d8_0066` is also the ellipse call registered for class `0xC`. See [Paint](paint.md).
+**Verified.** `PaintPolygon`, `ScaleTwipsToScreen`, and `SetPointArray` are the same addresses the paint notes read. `FUN_13d8_0066` is also the ellipse call registered for class `0xC`. See [Paint](paint.md).
 
 **Unverified.** Candidates: [bas_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80bas_knownnames/bas_nameable.tsv).
 
@@ -50,7 +50,7 @@ A later reading of the same body wins when it disagrees with the candidate. `FUN
 | `FUN_1130_32ce` | `BitBltHelper5` |
 | `FUN_1010_1a0a` | `SendMessageHelper` |
 
-The shell's paint handoff is still `CLIENTTOPAGE` then BAS ordinal 26. These RTM names are helpers inside the shell, not that handoff. Candidates: [rtm_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80rtm_knownnames/rtm_nameable.tsv).
+**Verified.** The shell's paint handoff is still `CLIENTTOPAGE` then BAS ordinal 26. These RTM names are helpers inside the shell, not that handoff. Candidates: [rtm_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80rtm_knownnames/rtm_nameable.tsv).
 
 ## TB80BMP
 
@@ -71,7 +71,7 @@ The shell's paint handoff is still `CLIENTTOPAGE` then BAS ordinal 26. These RTM
 | `FUN_1000_0162` | `Lz77ExpandCaller` |
 | `FUN_1000_0752` | `Lz77ExpandCaller2` |
 
-`FUN_1000_0031` is the same `Lz77Expand` the runtime notes name. A bitmap id stored in the book is still resolved by `FUN_1028_218a` in BAS. Candidates: [bmp_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80bmp_knownnames/bmp_nameable.tsv).
+**Verified.** `FUN_1000_0031` is the same `Lz77Expand` the runtime notes name. A bitmap id stored in the book is still resolved by `FUN_1028_218a` in BAS. Candidates: [bmp_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80bmp_knownnames/bmp_nameable.tsv).
 
 ## TB80CMP
 
@@ -158,6 +158,6 @@ The UTL classification strings (Page, Button, Field, and the rest) are a differe
 | RCR | `FUN_1008_2190` | `RcrAlloc2` |
 | RCR | `FUN_1008_aa62` | `RcrStrCpy` |
 
-`FUN_1008_aa62` is also the first call inside `ASYMTBKFXINIT` in the RCR init note. The rename calls it `RcrStrCpy`. Both sentences are in the notes. See [Runtimes](runtimes.md).
+**Verified.** `FUN_1008_aa62` is also the first call inside `ASYMTBKFXINIT` in the RCR init note. The rename calls it `RcrStrCpy`. Both sentences are in the notes. See [Runtimes](runtimes.md).
 
 **Unverified.** JPG and VBX have confirmed names in `naming_summary.md` (`JpgAlloc`, and six `Vbx*` helpers) and no `*_knownnames` folder in the v1.0.0r5 tree. The summary does not give those JPG and VBX addresses.

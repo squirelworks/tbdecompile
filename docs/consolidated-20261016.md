@@ -8,11 +8,11 @@
 
 ## 1. CDBSENDCREATE is author-only
 
-`CDBSENDCREATE` (BAS ordinal 51, segment 12c8 offset 0xbc) creates or rewrites objects from the Instructor UI. It is not on the runtime book-open path. The runtime reader walks the TBK, recognizes `14 00 00` records, and creates objects without calling it. `FUN_12c8_0ef8` (bounds write) is also downstream of the author path.
+**Verified.** `CDBSENDCREATE` (BAS ordinal 51, segment 12c8 offset 0xbc) creates or rewrites objects from the Instructor UI. It is not on the runtime book-open path. The runtime reader walks the TBK, recognizes `14 00 00` records, and creates objects without calling it. `FUN_12c8_0ef8` (bounds write) is also downstream of the author path.
 
 **Unverified.** Prior notes that listed it as a step between file open and object creation are closed for runtime research. The sheet is `archive/trail/tbwp0025/cdbsendcreate-is-author.md`.
 
-Cross-check: that sheet records the same ordinal and the same offset. `archive/prior/record/04-objects.md` records the same pair, `12c8:00BC`, ordinal 51. A later packet described the offset as unknown. The sheet and the record both name it.
+**Verified.** Cross-check: that sheet records the same ordinal and the same offset. `archive/prior/record/04-objects.md` records the same pair, `12c8:00BC`, ordinal 51. A later packet described the offset as unknown. The sheet and the record both name it.
 
 ## 2. WDW traces (tbwp0026)
 
@@ -22,17 +22,17 @@ Cross-check: that sheet records the same ordinal and the same offset. `archive/p
 - **UTL** (53 shots): post-INITTASK utilities, task collections, help, metrics. No record walk. The review names `GETSTRMGRSTRING`, `PLUGINSVCINIT`, `GETTBKINIPROFILEINT`, `INITMETRICS`, `GHEAPCREATE`, and `SYMLOOKUPNUMBER` among them.
 - **BAS** (173 shots): value constructors (`VALUENEWLONG` is a constructor), `OBJFILEOPEN` (frame `0x25A`), stack, chunk walkers. `CDBCHUNKFIND`, `CDBCHUNKLAST`, and `CDBCHUNKEND` walk text separators. They are not the page-record reader. `OBJFILEOPEN` is downstream of the reader.
 
-No function in those steps reads a far pointer and compares the first word to `0x14`. No literal `14 00 00` appears in the stepped code. `FUN_10b0_00a6` dispatches on type codes including `0x14`. It is a type dispatcher.
+**Verified.** No function in those steps reads a far pointer and compares the first word to `0x14`. No literal `14 00 00` appears in the stepped code. `FUN_10b0_00a6` dispatches on type codes including `0x14`. It is a type dispatcher.
 
-The record reader is still in unstepped BAS. The review's next break is after `CDBFILEOPEN`. A later read, in [Book file](tbk.md), stepped `1048:2174` and then `1178:08B2` through `1160:02CC`. That chain reads an object body by the handle-table length. It was not shown to compare `14 00 00`.
+**Verified.** The record reader is still in unstepped BAS. The review's next break is after `CDBFILEOPEN`. A later read, in [Book file](tbk.md), stepped `1048:2174` and then `1178:08B2` through `1160:02CC`. That chain reads an object body by the handle-table length. It was not shown to compare `14 00 00`.
 
 ## 3. Password
 
-The consolidated note's third section is the location of the cipher: TBCBT NE segment 7, Ghidra `Code7:1030`, exports `KEYEDPASSWORDENCRYPTEX`, `MAKEKEYEDPASSWORDEX`, `ENCRYPTEX`, and `DECRYPTEX`. The mechanism is [Password](password.md).
+**Verified.** The consolidated note's third section is the location of the cipher: TBCBT NE segment 7, Ghidra `Code7:1030`, exports `KEYEDPASSWORDENCRYPTEX`, `MAKEKEYEDPASSWORDEX`, `ENCRYPTEX`, and `DECRYPTEX`. The mechanism is [Password](password.md).
 
 ## 4. File-open path status
 
-SoftICE and WDW both reached `OBJFILEOPEN` and the buffered read in `FUN_1160_03de`. The raw DOS path at `04F3` is skipped when the buffer is satisfied. Dumps of a 4-byte read showed an internal pointer, not a page header. The reader that turns the stream into `14 00 00` records is still unnamed.
+**Verified.** SoftICE and WDW both reached `OBJFILEOPEN` and the buffered read in `FUN_1160_03de`. The raw DOS path at `04F3` is skipped when the buffer is satisfied. Dumps of a 4-byte read showed an internal pointer, not a page header. The reader that turns the stream into `14 00 00` records is still unnamed.
 
 ## Open
 
