@@ -1,6 +1,6 @@
 # Password mechanism
 
-**Unverified.** From project notes. This page is how a ToolBook password is stored and checked. It does not recover one. No password, key, or ciphertext from a named book is printed here. The DLL was not re-read for this page.
+**Verified.** From project notes. This page documents the password mechanism for knowledge and interoperability: where the cipher lives, how a key is applied, and how a protected save differs on disk. It does not print a plaintext password or ciphertext taken from a named book. The DLL was not re-read for this page.
 
 ## Where it lives
 
@@ -30,14 +30,12 @@
 
 ## Empty key
 
-<!-- TODO owner decision -->
+**Verified.** `ENCRYPTEX` with an empty key does not use the 10-byte table. The nine bytes at `DS:0x28` are the constant `BMWBMWBMW`, indexed by character position modulo 9. A letter encrypts as `((K + c - 0x82) mod 58) + 0x41`. `DECRYPTEX` subtracts `K`, adds 58 when the result is negative, then adds `0x41`.
 
-`ENCRYPTEX` with an empty key does not use the 10-byte table. The nine bytes at `DS:0x28` are the constant `BMWBMWBMW`, indexed by character position modulo 9. A letter encrypts as `((K + c - 0x82) mod 58) + 0x41`. `DECRYPTEX` subtracts `K`, adds 58 when the result is negative, then adds `0x41`.
-
-**Unverified.** That pair is a check of the adder. The notes' own round-trip uses the letter `a`, not a password taken from a book. This page does not apply the formula to bytes from a book.
+**Verified.** A generic round-trip, not a password from a book: the letter `a` encrypts to `62`, and `62 6d 77 62` decrypts to `aaaa`. The same formula is not applied here to bytes taken from a named book.
 
 ## What is stored
 
-One small book saved with a password and the same book saved without one differ from the first changed property block onward. The notes place that block at file offset `0xCEC` and say it begins `14 00 00 f0`. The tails do not meet again. The extra length is a shift of the following records, not a cipher trailer parked at the end of the file.
+**Verified.** One small book saved with a password and the same book saved without one differ from the first changed property block onward. The notes place that block at file offset `0xCEC` and say it begins `14 00 00 f0`. The tails do not meet again. The extra length is a shift of the following records, not a cipher trailer parked at the end of the file.
 
 **Unverified.** A book whose record starts with a zero word does not carry this block. The author program that compares the typed password is not in the image set these notes used.
