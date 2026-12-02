@@ -12,12 +12,12 @@ The full tables are the TSV files. This page does not copy them, so a later row 
 | `TB80W16` | `archive/prior/rename/w16_nameable.tsv` | `docs/naming.md` |
 | `TB80LNL` | `archive/prior/rename/lnl_nameable.tsv` | `docs/naming.md` |
 
-**Verified.** The BAS file at `archive/prior/rename/bas_nameable.tsv` matches `reference/worldview-v1.0.0r5/Modules/tb80bas_knownnames/bas_nameable.tsv`. Columns are `category`, `function`, `confirmed_name`.
+**Verified from project notes.** The BAS file at `archive/prior/rename/bas_nameable.tsv` matches `reference/worldview-v1.0.0r5/Modules/tb80bas_knownnames/bas_nameable.tsv`. Columns are `category`, `function`, `confirmed_name`.
 
-**Verified.** The same columns and the confirmed rows are also under `reference/worldview-v1.0.0r5/Modules/`. FLT, MM, NET, and RCR have confirmed-name READMEs there and no TSV.
+**Verified from project notes.** The same columns and the confirmed rows are also under `reference/worldview-v1.0.0r5/Modules/`. FLT, MM, NET, and RCR have confirmed-name READMEs there and no TSV.
 
 **Unverified** as addresses. `naming_summary.md` in that package names `JpgAlloc` and six `Vbx*` helpers and does not give their addresses.
 
-**Verified.** A pattern name is a candidate. Where a later note reads the body, that reading wins. `FUN_1040_0970` is `ExpandTextCore` in the CMP list and is the byte classifier in `docs/openscript.md`. `FUN_1028_23ec` is only a category row in the BAS TSV. `docs/resources.md` reads it as the extract body.
+**Verified from project notes.** A pattern name is a candidate. Where a later note reads the body, that reading wins. `FUN_1040_0970` is `ExpandTextCore` in the CMP list and is the byte classifier in `docs/openscript.md`. `FUN_1028_23ec` is only a category row in the BAS TSV. `docs/resources.md` reads it as the extract body.
 
-The scripts that applied names are the `rename_*.py` files in `archive/prior/rename/`. **Verified** as the scripts present there. Running them wants the listing they were written against, which is not in this repository.
+The scripts that applied names are the `rename_*.py` files in `archive/prior/rename/`. **Verified from project notes** as the scripts present there. Running them wants the listing they were written against, which is not in this repository.

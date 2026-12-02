@@ -39,4 +39,4 @@ The public pages. Source folders are linked, not copied.
 - [archive/](../archive/) — earlier notes. Not the public account, and not covered by the documentation licence
 Archive files that still name course material are listed in the pull request for the front-door branch, not in this tree.
 
-A statement on these pages is **Verified** when it names a function and an offset, or when it points at the file that does. It is **Unverified** when that file does not name the instruction.
+A statement on these pages is **Verified from project notes** when it names a function and an offset, or when it points at the file that does. It is **Unverified** when that file does not name the instruction.
