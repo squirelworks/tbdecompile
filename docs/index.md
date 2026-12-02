@@ -20,6 +20,9 @@ The public pages. Source folders are linked, not copied.
 - [Graphics records](graphics-records.md) — reader level, then author level
 - [Paint](paint.md)
 - [OpenScript](openscript.md)
+- [OpenScript reference](openscript-reference.md) — handler form, keywords, compile, expressions
+- [System books](system-books.md)
+- [Property ids](property-ids.md)
 - [Password](password.md) — mechanism only
 - [11.5 export](tbkx.md)
 
@@ -32,6 +35,7 @@ The public pages. Source folders are linked, not copied.
 - [Derived indexes](derived.md)
 - [Glossary](glossary.md)
 - [Open questions](open-questions.md)
+- [Research gaps](appendix-research-gaps.md)
 
 ## Where the sources sit
 
