@@ -8,11 +8,11 @@
 
 **Unverified.** `TB80NET.EXE` is a 16-bit New Executable. It is the network provider (zlib, `TBKNET3WNDPROC`, `TBK.INI`, window class `TbkNet3TB80`). Page records are read in BAS.
 
-**Verified.** `TB80RTM.EXE` is the 16-bit shell. Window classes the notes list: `TBKMain`, `TBKClient`, `TBKChildWindow`, `TBKReserved_1`, `SchedulerWndTB80`. A lesson click arrives on `TBKClient`. Paint leaves the shell at `CLIENTTOPAGE` and BAS ordinal 26. See [Paint](paint.md).
+**Verified from project notes.** `TB80RTM.EXE` is the 16-bit shell. Window classes the notes list: `TBKMain`, `TBKClient`, `TBKChildWindow`, `TBKReserved_1`, `SchedulerWndTB80`. A lesson click arrives on `TBKClient`. Paint leaves the shell at `CLIENTTOPAGE` and BAS ordinal 26. See [Paint](paint.md).
 
 **Unverified.** `TB80MAIN.EXE` is a 32-bit stub. It calls `TB80RMT` `CreateRemoteCallServer` and pumps keys. The book engine is `TB80BAS`.
 
-**Verified.** `tbload.exe` finds `ZZZTBKBOOKLOC` through `MINSTB32` (`FUN_00405460` in the runtime notes; the handoff is `FUN_00406a70` at `00406aa1`). See [Book file](tbk.md).
+**Verified from project notes.** `tbload.exe` finds `ZZZTBKBOOKLOC` through `MINSTB32` (`FUN_00405460` in the runtime notes; the handoff is `FUN_00406a70` at `00406aa1`). See [Book file](tbk.md).
 
 **Unverified.** `TB80W32.DLL` and `TB80W16.DLL` are the thunk halves. W16 is also the `DoCmd*` bus (`DoCmdDraw`, `DoCmdMouseDown`). `TBFILE32.DLL` supplies long filenames to the 16-bit engine.
 
@@ -48,4 +48,4 @@
 
 **Unverified.** `linkDLL` libraries add commands when a handler links them. This page does not list them.
 
-**Verified.** Author executables `TB80EDT.DLL` and `TB80.EXE` were not in the image set the notes used. The BAS exports `CDBEDITBOOK`, `CDBVIEWBOOK`, `CDBISVIEWERINGENERICEDITMODE`, and `TBXAUTHORMODE` are present. `CDBSENDCREATE` (`12c8:00BC`, ordinal 51) is the author create path that was read.
+**Verified from project notes.** Author executables `TB80EDT.DLL` and `TB80.EXE` were not in the image set the notes used. The BAS exports `CDBEDITBOOK`, `CDBVIEWBOOK`, `CDBISVIEWERINGENERICEDITMODE`, and `TBXAUTHORMODE` are present. `CDBSENDCREATE` (`12c8:00BC`, ordinal 51) is the author create path that was read.

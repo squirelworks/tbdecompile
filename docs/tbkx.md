@@ -4,7 +4,7 @@
 
 ## What was checked
 
-**Verified** as the export that was produced, from the format notes. In `Instructor115.ini`, under `[Options]`, `saveSpecial=true` is set. The book is opened, the version warning is answered, Author level is F3, and File → Save To XML writes a folder named for the book plus `TBX`. A `.tbkx` file is a ZIP of that folder. Opening the ZIP in 11.5 imports it and rebuilds a book.
+**Verified from project notes** as the export that was produced, from the format notes. In `Instructor115.ini`, under `[Options]`, `saveSpecial=true` is set. The book is opened, the version warning is answered, Author level is F3, and File → Save To XML writes a folder named for the book plus `TBX`. A `.tbkx` file is a ZIP of that folder. Opening the ZIP in 11.5 imports it and rebuilds a book.
 
 **Unverified.** The schema says Bounds is required on a draw object and Vertices is optional. The 8.1 file stores bounds. The export expands those bounds into a Vertices list. The schema spells IrregularPolygon `IrregularPloygon`. Saving from the 11.5 trial converts the book. An 8.1 runtime cannot open that converted file. 8.1 stores an imported picture as a basic blob and turns it into a BMP. 11.5 stores WMF, JPG, TIF, BMP, PNG, and GIF as themselves.
 

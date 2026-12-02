@@ -2,7 +2,7 @@
 
 **Unverified.** Recorded from version resources and export names on the unpacked TB80 images, then checked against the later runtime notes. Segment counts and the NE-to-listing crosswalk stay in [archive/prior/maps/](../archive/prior/maps/). Per-DLL rename folders are in [reference/worldview-v1.0.0r5/Modules/](../reference/worldview-v1.0.0r5/Modules/).
 
-**Verified.** `TB80BAS.DLL` is a 16-bit New Executable. The listing base is `0x1000 + (NE segment − 1) × 8`. See [Overview](overview.md).
+**Verified from project notes.** `TB80BAS.DLL` is a 16-bit New Executable. The listing base is `0x1000 + (NE segment − 1) × 8`. See [Overview](overview.md).
 
 ## Process
 
@@ -35,7 +35,7 @@
 | `CDBSENDCREATE` | 51, `12c8:00BC` | Author create and rewrite. |
 | `TBXEXECSCRIPT` | 405, `1268:060C` | Script export. Body unread. |
 
-**Verified.** `CDB*` and `OBJ*` are both exported bodies. Ordinals 1 through 56 are `CDB*`. Ordinal 57 is `LOCKPATTERN` (`1098:0876`). `OBJ*` in NE segment 47 (Ghidra `1170`) is allocation, lock, and the object file: `OBJNEWNEAR`, `OBJLOCK`, `OBJUNLOCK`, `OBJFILEOPEN`, `OBJGETHDRLONG`, and the rest of that set. `CDBGETVALUEEX` locks with `OBJLOCKNEAR`, calls the code pointer in the `0x76` slot, and calls `OBJUNLOCK`. The index expression is `(param_7 & 0xff) * 0x76`.
+**Verified from project notes.** `CDB*` and `OBJ*` are both exported bodies. Ordinals 1 through 56 are `CDB*`. Ordinal 57 is `LOCKPATTERN` (`1098:0876`). `OBJ*` in NE segment 47 (Ghidra `1170`) is allocation, lock, and the object file: `OBJNEWNEAR`, `OBJLOCK`, `OBJUNLOCK`, `OBJFILEOPEN`, `OBJGETHDRLONG`, and the rest of that set. `CDBGETVALUEEX` locks with `OBJLOCKNEAR`, calls the code pointer in the `0x76` slot, and calls `OBJUNLOCK`. The index expression is `(param_7 & 0xff) * 0x76`.
 
 **Unverified.** Outside BAS, the import tables that name `TB80BAS` are RTM, CMP, NET, and FLT. RTM's BAS relocations are `CDB*`, `VALUE*`, `STACK*`, `HEAP*` / `TBHEAP*`, and `RESMGR*`. The `OBJ*` name among them is `OBJBOOKVERSION`.
 
