@@ -27,7 +27,7 @@ These are contemporary accounts, not a census. A press release is a press releas
 
 **Marketing, not a customer list.** A 1999 Asymetrix page said companies like AT&T, Lucent, Metropolitan Life, and Boeing were doing online learning with the company's tools. "Like" is doing a lot of work. That sentence is not evidence those firms ran ToolBook II 8.1, or any particular version.
 
-The Department of Defense was, in Asymetrix's own telling, one of the largest markets for this kind of training software. The interesting part for this project is narrower. The lessons on disk are one contractor's electronics curriculum for the Navy, built on the native 8.1 runtime, not the DHTML export and not Librarian.
+The Department of Defense was, in Asymetrix's own telling, one of the largest markets for this kind of training software. The interesting part for this project is narrower. The lessons on disk are a training course set, built on the native 8.1 runtime, not the DHTML export and not Librarian.
 
 ## Who would care now
 

@@ -233,7 +233,7 @@ end
 
 - `[redacted: book-specific password material, withheld]`: shell pages (menus, splash, minimum requirements, test console).
 - `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`: resource containers + helpers (path manager, quiz, recording).
-- Lessons call into them (`initializebase`, `openSession`, `gotoPageList`, `go to page "P310" of book "[redacted: book-specific password material, withheld]"`).
+- Lessons call into them (the shell initialisers, the session-open handler, the page-list handler, and a jump to a page of another book).
 - Cross-book jumps are resolved by the engine’s book table.
 
 ## 7. What Is Solid vs. Still Open
