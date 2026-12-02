@@ -19,8 +19,8 @@ These are contemporary accounts, not a census. A press release is a press releas
 **Named in trade press as users or pilots of the authoring tools.**
 
 - Northrop Grumman, under an Air Force aircrew-training contract, adopted ToolBook II Assistant 6.5 to move faster-changing lessons off an older simulation system. An instructional designer there described video synchronized to highlighted text, aimed at manufacturing training. (FCW, November 1998.)
-- A training organisation. In 1997 Asymetrix demonstrated a ToolBook II lesson for trainees, with results sent back to the company. The integrator named in the piece was Advanced Acoustics Concepts. The same season, Asymetrix had bought AimTech and allied with Raytheon E-Systems on a training course set. (FCW, November 1997.)
-- A training organisation. ToolBook II was one of four authoring tools in a project for designers of a training course set. (FCW, December 1996.)
+- The Navy. In 1997 Asymetrix demonstrated a ToolBook II lesson taken by a sailor on the USS Princeton, with results sent by satellite to Dahlgren, Virginia, and the company. The integrator named in the piece was Advanced Acoustics Concepts. The same season, Asymetrix had bought AimTech and allied with Raytheon E-Systems on Navy course modernization. (FCW, November 1997.)
+- Naval Professional Development and Technology Center, Pensacola. ToolBook II was one of four authoring tools in a project for designers of Navy technical courses. (FCW, December 1996.)
 - Air Education and Training Command, Randolph Air Force Base, planning a pilot of Asymetrix course management and a set of military-police modules. That article is about Librarian as much as about the authoring tool. (FCW, April 1998.)
 - Buckman Laboratories, a specialty-chemical company, used ToolBook II Instructor and Ingenium for a learning center. The company's own case study claims 9,000 hours of multilingual training to 1,242 people in 1998. Treat the hour counts as the company's number.
 - A 1994 UK ToolBook User Conference, and a Bristol medical-school paper on building lessons from templates without scripting. There was a user community outside the US military.
