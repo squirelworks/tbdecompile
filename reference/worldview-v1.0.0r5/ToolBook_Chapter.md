@@ -1,12 +1,12 @@
 # Chapter: Understanding the ToolBook 8.0 Reverse-Engineering Effort
 
-This chapter summarizes the state of the work on a course set (ToolBook II 8.1 shells, book version 01 00 00 08). It is written so that a reader who has not followed every SoftICE session or Ghidra pass can still see what was learned, what already works, and what remains open.
+This chapter summarizes the state of the work on a training course set (ToolBook II 8.1 shells, book version 01 00 00 08). It is written so that a reader who has not followed every SoftICE session or Ghidra pass can still see what was learned, what already works, and what remains open.
 
 ## 1. What the books are
 
 The course files are classic Asymetrix/Click2learn ToolBook books. Each `.tbk` begins with a short PE stub (0xC00 bytes, no real code) followed by the book body. The magic `ZZZTBKBOOKLOC` and the value `0x22222222` mark the start of the real book data. The opener is `tbload.exe` via `MINSTB32.dll`. The runtime engine that actually interprets the book is the 16-bit NE binary `TB80RTM.EXE` (unpacked from its SLR Optloader wrapper). Supporting DLLs (`TB80BAS`, `TB80CMP`, `TB80BMP`, `TB80UTL`, `TB80W16`, and others) supply object types, painting, OpenScript compilation/expansion, bitmaps, and windowing.
 
-The courses themselves are a course set. The course menu file lists one menu plus twenty rating tracks. On disk there are hundreds of lesson `.tbk` files; the work has concentrated on one well-understood example, `[redacted: book-specific password material, withheld]` ([redacted: book-specific password material, withheld]), plus the shared shell `[redacted: book-specific password material, withheld]` and the system books (`[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `tb80r.sbk`).
+The courses themselves are a training course set. The course menu file lists one menu plus twenty rating tracks. On disk there are hundreds of lesson `.tbk` files; the work has concentrated on one well-understood example, `[redacted: book-specific password material, withheld]` ([redacted: book-specific password material, withheld]), plus the shared shell `[redacted: book-specific password material, withheld]` and the system books (`[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `tb80r.sbk`).
 
 ## 2. On-disk structure that is now understood
 
@@ -23,7 +23,7 @@ Polygon geometry (the case that has been solved) is stored in `14 00 00` subtype
 Several generations of clean-room readers exist:
 
 - Early HTML/XML viewers walk the page marker, extract text and quoted jumps, and present a frame-plus-book UI.
-- Lessonshell readers hold pages, Next/Back items, quiz choices, and decoded script. The shell walks `gotoPageList`, `setupQuizPage`, and answer handling. [redacted: book-specific password material, withheld] is the best rendering achieved so far.
+- Lessonshell readers hold pages, Next/Back items, quiz choices, and decoded script. The shell walks the page-list handler, the quiz-page setup handler, and answer handling. [redacted: book-specific password material, withheld] is the best rendering achieved so far.
 - Python and C++ packages parse a book and emit HTML or drive a simple player. System-book stubs supply the path manager, bookmarking, and popup behavior that lessons expect.
 - A self-contained GUI serves either a raw `.tbk` or a lessonshell JSON, showing page lists, field text, and quoted jumps. Graphics are still omitted.
 
@@ -71,7 +71,7 @@ Export names and version resources from the unpacked images are written up in `M
 
 ### A second way to read a book
 
-JohnDoe1, a former SumTotal ToolBook writer and support programmer, described a hidden ToolBook 11.5 command that saves a book as `.TBKX`. That file is a ZIP of the media plus an XML description of pages, objects, bounds, layers, and properties. It was introduced around 9.5. The constraints (32-bit 11.5, MSXML 4, the unresettable 30-day trial, and the permanent trial banner on any book the trial saves) are in `SME/README.md`.
+JohnDoe1, a former SumTotal ToolBook writer and support programmer, described a hidden ToolBook 11.5 command that saves a book as `.TBKX`. That file is a ZIP of the media plus an XML description of pages, objects, bounds, layers, and properties. It was introduced around 9.5. The constraints (32-bit 11.5, MSXML 4, and the permanent trial banner on any book the trial saves) are in `SME/README.md`.
 
 As of 2026-10-12 JohnDoe1 was testing the 8.1 to 11.5 to `.TBKX` steps and had not sent them. No [redacted: book-specific password material, withheld] lesson has been opened in 11.5. The personal name and the Knowledge Base address are not in this repository.
 

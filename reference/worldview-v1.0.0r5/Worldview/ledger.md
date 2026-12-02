@@ -17,7 +17,7 @@ The engine notes cite TBpipeline at `93ce117` unless a claim says otherwise. The
 | WV-010 | Not true | On-disk `14 00 00 01` becomes `14 00 00 11` in memory. |
 | WV-027 | Known | ToolBook 8.1 calls 16-bit `USER`, `GDI`, and `KERNEL`, not `USER32`. |
 | WV-028 | Known | Windows 98 can step this engine. 32-bit XP can run it. 64-bit Windows cannot. |
-| WV-029 | Known | Published users are training shops and the Navy lessons on disk, not a living authoring market. |
+| WV-029 | Known | Published users are training shops and a training course set on disk, not a living authoring market. |
 | WV-030 | Thought | Someone outside this set who still holds a native 8.x book has the same problem. |
 | WV-031 | Known | `.tbk` and `.sbk` are the same container. The page name is at offset `0x0B`. |
 | WV-032 | Known | OpenScript `C0`–`DF` is a back-reference, not a call. |
@@ -32,7 +32,7 @@ The engine notes cite TBpipeline at `93ce117` unless a claim says otherwise. The
 | WV-045 | Known | A gap in the Ghidra HTML is not proof the function is absent. |
 | WV-046 | Known | 11.5 with `saveSpecial=true` writes a `.TBK TBX` folder. A `.TBKX` is that folder zipped. |
 | WV-047 | Not true | ToolBook 8.1 is a 32-bit program. |
-| WV-048 | Known | The public Knowledge Base at dennydedmore.com records post-EOL activation constraints, 11.5 Patch 4, and the Repair Kit. |
+| WV-048 | Known | The public ToolBook Knowledge Base records post-EOL activation constraints, 11.5 Patch 4, and the Repair Kit. |
 | WV-049 | Known | [redacted: book-specific password material, withheld] |
 | WV-050 | Known | [redacted: book-specific password material, withheld] |
 | WV-051 | Known | A plain `To Handle` prefix finds 76 handlers in `[redacted: book-specific password material, withheld]` and 100 in `[redacted: book-specific password material, withheld]`, and almost all of them are `buttonClick`. |
@@ -82,7 +82,7 @@ Falsify: a page whose bitmap is placed by this reader, or a quiz that scores.
 
 ### WV-048
 
-The public ToolBook Knowledge Base hosted by Denny Dedmore at https://dennydedmore.com/toolbook/knowledgebase/kb/ records that no new activations are possible after 31 December 2021, that 11.5 Patch 4 (4 August 2015) supersedes earlier patches and fixes several DHTML and browser issues, and that the Repair Kit is the preferred recovery for a corrupted book. These are historical support facts. They do not change the 8.1 binary findings.
+The public ToolBook Knowledge Base, preserved by a contributor, records that no new activations are possible after 31 December 2021, that 11.5 Patch 4 (4 August 2015) supersedes earlier patches and fixes several DHTML and browser issues, and that the Repair Kit is the preferred recovery for a corrupted book. These are historical support facts. They do not change the 8.1 binary findings.
 
 Evidence: the pages summarized in `SME/kb-notes.md` and `Worldview/2026-10-19-kb.md`.
 Falsify: an activation server that still issues new keys, or a Patch 4 that does not contain the listed fixes.
@@ -100,7 +100,7 @@ Falsify: an activation server that still issues new keys, or a Patch 4 that does
 Scanning for a plain `To Handle` name and expanding the body finds 76 handlers in `[redacted: book-specific password material, withheld]`: 75 are `buttonClick` and one is `EnterPage`. The same scan finds 100 handlers in `[redacted: book-specific password material, withheld]`, all `buttonClick`. The 11.5 export of `[redacted: book-specific password material, withheld]` has eleven handler names. Ten of them are not stored as that plain prefix, so this scan does not see them. `tb80r.sbk` and `[redacted: book-specific password material, withheld]` return none, because the name is compressed too.
 
 Evidence: the expander in openscript_analysis `v1.0.0r9`, run on those books.
-Falsify: a plain `To Handle` name in `[redacted: book-specific password material, withheld]` that is not `buttonClick`, or an `EnterPage` body from `[redacted: book-specific password material, withheld]` that does not call `getLogoBook()`.
+Falsify: a plain `To Handle` name in `[redacted: book-specific password material, withheld]` that is not `buttonClick`, or an `EnterPage` body from `[redacted: book-specific password material, withheld]` that does not call the handler that returns the logo book.
 
 ## Thought
 
