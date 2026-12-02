@@ -37,6 +37,6 @@ The public pages. Source folders are linked, not copied.
 
 - [reference/](../reference/) — the tbworldview tag, with course names and WV-049/WV-050 redacted
 - [archive/](../archive/) — earlier notes. Not the public account, and not covered by the documentation licence
-- [Owner-decision paths](owner-decision-paths.md) — archive files that still name course material
+Archive files that still name course material are listed in the pull request for the front-door branch, not in this tree.
 
 A statement on these pages is **Verified** when it names a function and an offset, or when it points at the file that does. It is **Unverified** when that file does not name the instruction.
