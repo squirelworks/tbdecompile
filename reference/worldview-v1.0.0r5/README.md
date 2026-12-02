@@ -1,7 +1,7 @@
 # TBWorldview
 
 Written record of the ToolBook 8 reverse-engineering work.
-The books are Navy electronics lessons that ran in Click2learn ToolBook II 8.1 shells.
+The books are a course set that ran in Click2learn ToolBook II 8.1 shells.
 The engine is the 16-bit Asymetrix runtime `TB80RTM`.
 
 This repository is the notes. It does not contain the ToolBook binaries, the course books, or the reader source.

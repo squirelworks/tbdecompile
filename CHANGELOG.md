@@ -33,7 +33,7 @@ Proposed. The owner confirms the version and cuts the tag. Draft notes are `RELE
 
 ## v0.0.10r2 — 2026-10-21
 
-- Chapter 5. A button's picture ids are in the block at live `+0x28` (G-008). A stored bitmap is an 8-byte prefix and then a BMP; `9e954d01.tbk` has 67 (G-009). The lookup is a per-type directory in segment `1028`, not `TB80BMP` and not `TB80FLT` (G-010). Fill and stroke are G-011.
+- Chapter 5. A button's picture ids are in the block at live `+0x28` (G-008). A stored bitmap is an 8-byte prefix and then a BMP; a course book has 67 (G-009). The lookup is a per-type directory in segment `1028`, not `TB80BMP` and not `TB80FLT` (G-010). Fill and stroke are G-011.
 - Chapter 5.4. Class 8 is the rectangle, class `0xC` the ellipse, class `0xD` the rounded rectangle.
 - Chapter 4.5. A live page names its background at `+0x47` / `+0x49`. The on-disk page is still not matched.
 - Chapter 4.7. Script mode and script word by class, including the book at `+0x24`. A group's 10-byte child entry.
@@ -55,11 +55,11 @@ Proposed. The owner confirms the version and cuts the tag. Draft notes are `RELE
 - Appendix L is the Bochs card. Chapter 7.6 points at it. The selectors from that boot are `maps/bochs-20261020.md`.
 - Chapter 4.6. A lesson open reads an object body through `1178:08B2` → `1188:04DA` → `1188:08D6` → `1160:02CC`. `HUGEGETDATA` was not on that path. The handler for the traced handle is still open.
 - Chapter 16.6. The empty-key branch of `ENCRYPTEX` does not use the keyed table. The keyed path is still open.
-- Chapter 14. The plain-prefix counts are restated: 75 `buttonClick` and one `EnterPage` in `9e954d01.tbk`, and 100 `buttonClick` in `nida81.tbk`. The expander that matches this chapter is `openscript_analysis` `v1.0.0r9`.
+- Chapter 14. The plain-prefix counts are restated: 75 `buttonClick` and one `EnterPage` in a course book, and 100 `buttonClick` in the course menu file. The expander that matches this chapter is `openscript_analysis` `v1.0.0r9`.
 
 ## v0.0.8r1 — 2026-10-17
 
-- An author password on `ssssssssssss.tbk` did not load `TBCBT`. `nc81base.sbk` was refused and did not open. Chapter 16.5.
+- An author password on `ssssssssssss.tbk` did not load `TBCBT`. The course system book was refused and did not open. Chapter 16.5.
 - The printable parts are the release assets. v0.0.8 tagged the edition and uploaded no PDFs.
 
 ## v0.0.8 — 2026-10-16

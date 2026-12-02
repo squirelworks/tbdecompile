@@ -1,12 +1,12 @@
 # Chapter: Understanding the ToolBook 8.0 Reverse-Engineering Effort
 
-This chapter summarizes the state of the work on the [redacted: book-specific password material, withheld] ATT Master_3 ToolBook courses (ToolBook II 8.1 shells, book version 01 00 00 08). It is written so that a reader who has not followed every SoftICE session or Ghidra pass can still see what was learned, what already works, and what remains open.
+This chapter summarizes the state of the work on a course set (ToolBook II 8.1 shells, book version 01 00 00 08). It is written so that a reader who has not followed every SoftICE session or Ghidra pass can still see what was learned, what already works, and what remains open.
 
 ## 1. What the books are
 
 The course files are classic Asymetrix/Click2learn ToolBook books. Each `.tbk` begins with a short PE stub (0xC00 bytes, no real code) followed by the book body. The magic `ZZZTBKBOOKLOC` and the value `0x22222222` mark the start of the real book data. The opener is `tbload.exe` via `MINSTB32.dll`. The runtime engine that actually interprets the book is the 16-bit NE binary `TB80RTM.EXE` (unpacked from its SLR Optloader wrapper). Supporting DLLs (`TB80BAS`, `TB80CMP`, `TB80BMP`, `TB80UTL`, `TB80W16`, and others) supply object types, painting, OpenScript compilation/expansion, bitmaps, and windowing.
 
-The courses themselves are Navy electronics CAI (not the drug-abuse institute of the same name). `courses.xml` is a menu export that lists 0_MASTER3 plus twenty rating tracks. On disk there are hundreds of lesson `.tbk` files; the work has concentrated on one well-understood example, `[redacted: book-specific password material, withheld]` ([redacted: book-specific password material, withheld]), plus the shared shell `[redacted: book-specific password material, withheld]` and the system books (`[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `tb80r.sbk`).
+The courses themselves are a course set. The course menu file lists one menu plus twenty rating tracks. On disk there are hundreds of lesson `.tbk` files; the work has concentrated on one well-understood example, `[redacted: book-specific password material, withheld]` ([redacted: book-specific password material, withheld]), plus the shared shell `[redacted: book-specific password material, withheld]` and the system books (`[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `tb80r.sbk`).
 
 ## 2. On-disk structure that is now understood
 
