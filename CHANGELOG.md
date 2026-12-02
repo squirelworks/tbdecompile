@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.1.0 — 2026-12-02
+
+Proposed. The owner confirms the version and cuts the tag. Draft notes are `RELEASE_NOTES_v0.1.0.md`. The version string is this heading.
+
+- The front door is the internal account of TB80: modules, naming, the `.tbk` container, resources, objects, OpenScript, paint, the password mechanism, the 16 October corrections, runtimes, and the live stops. Each layout claim is tied to a function and offset, or marked unverified. Lines taken from the project notes say so.
+- `reference/worldview-v1.0.0r5/` is the tbworldview tree at tag `v1.0.0r5`, sources and PDFs included.
+- `LICENSE` is the CC BY 4.0 legal text. It covers the new documentation (this README's sibling pages under `docs/`, the README, and the reference index we wrote). `archive/` and course-derived extracts are not covered.
+- Book-specific password material and course names in `reference/` and `docs/` are redacted. The archive files that still name them are listed in the pull request. Those files were already on `main`.
+- The previous front door (`record/`, `trail/`, `manual/`, `research/`, `maps/`, `rename/`, `repair/`, `cipher/`, `editions/`, and the old root and archive READMEs) now lives under `archive/prior/`. Viewers, sheets, and the numbered trail stay under `archive/`. `archive/README.md` is the guide to that tree.
+- Paths in older changelog entries still use the pre-move layout.
+
 ## v0.0.11r1 — 2026-10-27
 
 - Chapter 9. Foollege and Foolcollege are the same layer. Foollege holds the students. It is not a second program, and it is not a running server. The v0.0.11 PDF still has the old sentence.
@@ -22,7 +33,7 @@
 
 ## v0.0.10r2 — 2026-10-21
 
-- Chapter 5. A button's picture ids are in the block at live `+0x28` (G-008). A stored bitmap is an 8-byte prefix and then a BMP; `9e954d01.tbk` has 67 (G-009). The lookup is a per-type directory in segment `1028`, not `TB80BMP` and not `TB80FLT` (G-010). Fill and stroke are G-011.
+- Chapter 5. A button's picture ids are in the block at live `+0x28` (G-008). A stored bitmap is an 8-byte prefix and then a BMP; a course book has 67 (G-009). The lookup is a per-type directory in segment `1028`, not `TB80BMP` and not `TB80FLT` (G-010). Fill and stroke are G-011.
 - Chapter 5.4. Class 8 is the rectangle, class `0xC` the ellipse, class `0xD` the rounded rectangle.
 - Chapter 4.5. A live page names its background at `+0x47` / `+0x49`. The on-disk page is still not matched.
 - Chapter 4.7. Script mode and script word by class, including the book at `+0x24`. A group's 10-byte child entry.
@@ -43,12 +54,12 @@
 
 - Appendix L is the Bochs card. Chapter 7.6 points at it. The selectors from that boot are `maps/bochs-20261020.md`.
 - Chapter 4.6. A lesson open reads an object body through `1178:08B2` → `1188:04DA` → `1188:08D6` → `1160:02CC`. `HUGEGETDATA` was not on that path. The handler for the traced handle is still open.
-- Chapter 16.6. Empty-key `ENCRYPTEX` uses `BMWBMWBMW` at `DS:0x28`. The NIDA system books store `62 70 49 6a 7a`. That is the author password. The word is not printed. The keyed 10-byte path is still open. `cipher/empty_key.py` is the empty-key pair.
-- Chapter 14. The plain-prefix counts are restated: 75 `buttonClick` and one `EnterPage` in `9e954d01.tbk`, and 100 `buttonClick` in `nida81.tbk`. The expander that matches this chapter is `openscript_analysis` `v1.0.0r9`.
+- Chapter 16.6. The empty-key branch of `ENCRYPTEX` does not use the keyed table. The keyed path is still open.
+- Chapter 14. The plain-prefix counts are restated: 75 `buttonClick` and one `EnterPage` in a course book, and 100 `buttonClick` in the course menu file. The expander that matches this chapter is `openscript_analysis` `v1.0.0r9`.
 
 ## v0.0.8r1 — 2026-10-17
 
-- An author password on `ssssssssssss.tbk` did not load `TBCBT`. `nc81base.sbk` was refused and did not open. Chapter 16.5.
+- An author password on `ssssssssssss.tbk` did not load `TBCBT`. The course system book was refused and did not open. Chapter 16.5.
 - The printable parts are the release assets. v0.0.8 tagged the edition and uploaded no PDFs.
 
 ## v0.0.8 — 2026-10-16
