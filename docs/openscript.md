@@ -1,6 +1,6 @@
 # OpenScript
 
-A script is bytes on an object, or a resource those bytes name. Compile and expand live in `TB80CMP`. The expression switch that was read lives in `TB80BAS`.
+**Unverified.** A script is bytes on an object, or a resource those bytes name. Compile and expand live in `TB80CMP`. The expression switch that was read lives in `TB80BAS`.
 
 ## Which bytes
 

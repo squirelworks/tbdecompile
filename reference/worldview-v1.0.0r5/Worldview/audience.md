@@ -14,7 +14,7 @@ Two products shared the name. Assistant was templates and no programming. Instru
 
 These are contemporary accounts, not a census. A press release is a press release.
 
-**Known from the books in this project.** Nida Corporation wrote the electronics lessons for Navy advanced technical training and shipped them as ToolBook II 8.1 shells. That use is not a clipping. The copyright pages and the lesson text are in the files.
+**Known from the books in this project.** [redacted: book-specific password material, withheld]
 
 **Named in trade press as users or pilots of the authoring tools.**
 
@@ -35,8 +35,8 @@ Not a new generation of authors. The product is dead. Assistant was already reti
 
 The people who still have a reason:
 
-- Anyone holding an 8.x book they cannot open. That is a 16-bit runtime on a 64-bit machine, which does not start. A 32-bit Windows XP virtual machine still runs it. A reader that does not need the virtual machine is the other way through the same door. The Nida electronics set is the case this project is for. The same door fits other native 8.x CBT that was distributed on CD and then stranded.
-- A school or a contractor that bought the Nida trainer and still has the discs. The trainer half is the part that talked to Nida's own systems. The lesson half is the books.
+- Anyone holding an 8.x book they cannot open. That is a 16-bit runtime on a 64-bit machine, which does not start. A 32-bit Windows XP virtual machine still runs it. A reader that does not need the virtual machine is the other way through the same door. [redacted: book-specific password material, withheld] The same door fits other native 8.x CBT that was distributed on CD and then stranded.
+- A school or a contractor that still has the discs. [redacted: book-specific password material, withheld] The lesson half is the books.
 - An author who still has the `.tbk` and wants the text, the figures, and the questions out. ToolBook 11.5's `.TBKX` export is the vendor's own answer to that, if the old book opens there. It has not been tried on these lessons. See WV-009.
 - Preservation. ToolBook is a 1990 Windows authoring line with a real user conference, a named language, and a body of training material that will not run on a current desktop. That is a software-history problem, not a product problem.
 

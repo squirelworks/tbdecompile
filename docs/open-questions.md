@@ -2,11 +2,11 @@
 
 ## Reader and Author
 
-The comparison of paint and hit-testing between Reader and Author is unpublished. This page records no offsets for it. No hit-test function is named in the notes this write-up uses.
+**Unverified.** The comparison of paint and hit-testing between Reader and Author is unpublished. This page records no offsets for it. No hit-test function is named in the notes this write-up uses.
 
 ## Not settled against the notes
 
-These are the claims this write-up was asked to carry and could not tie to one instruction, or that two notes state differently. The pages above keep the longer form.
+**Unverified.** These are the claims this write-up was asked to carry and could not tie to one instruction, or that two notes state differently. The pages above keep the longer form.
 
 - Product box name 8.0 against the notes' ToolBook II 8.1. The header bytes `01 00 00 08` are what the format notes record. No version-resource offset was quoted.
 - A count of 192 segments in `TB80BAS`. The crosswalk's index row for the BAS listing records 199. Segment 192 is one row of that table.

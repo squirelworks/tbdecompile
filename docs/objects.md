@@ -26,7 +26,7 @@ The store note identifies word 1 as the text handle and word 0 as the style-run 
 
 ### Font table
 
-Two notes, not shown to be the same table.
+**Unverified.** Two notes, not shown to be the same table.
 
 **Unverified** as a code site. The paint note says the book's font table is the pointer at book `+0x28`. A style run's word at `+2` is an entry pointer. The value 1 means the field's font at `+0x22`. It does not name the function that reads `+0x28`.
 
@@ -47,7 +47,7 @@ Four slots, `0x12` bytes each. The resource id the note records:
 
 The same note measures `+6` (resource type), `+8` (width), `+0xA` (height), and `+0x10` (id) from the start of a slot. The normal slot is at block `+0x05`, so the id at slot `+0x10` is block `+0x15`. The same `+0x10` lands on `+0x27`, `+0x39`, and `+0x4B` for the other three slots. `FUN_1128_1e44` (`1128:1E44`) is the function cited for the normal id: the button stores the directory id plus one. Which directory word that id matches is the disagreement in [Resources](resources.md).
 
-The bytes behind a bitmap id are in [Resources](resources.md).
+**Unverified.** The bytes behind a bitmap id are in [Resources](resources.md).
 
 ## Groups
 

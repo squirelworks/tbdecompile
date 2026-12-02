@@ -2,7 +2,7 @@
 
 Live stops in these notes were taken on Windows 98. SoftICE was the debugger inside the guest until the later Bochs sessions, which keep the debugger outside the guest. A selector dies at the next boot. The offset inside the NE segment does not. The breakpoint that survives is an export (`TB80BAS!OBJFILEOPEN`, or `TB80BAS.Ordinal_8`) or a Ghidra offset after `MAP` has given the selector.
 
-The printable card is [reference/worldview-v1.0.0r5/SoftICE/SoftICE_Notes.pdf](../reference/worldview-v1.0.0r5/SoftICE/SoftICE_Notes.pdf). The procedure notes in the previous statement are [archive/prior/manual/sources/appendix-g-softice.md](../archive/prior/manual/sources/appendix-g-softice.md) and [archive/prior/manual/sources/appendix-l-bochs.md](../archive/prior/manual/sources/appendix-l-bochs.md).
+**Unverified.** The printable card is [reference/worldview-v1.0.0r5/SoftICE/SoftICE_Notes.pdf](../reference/worldview-v1.0.0r5/SoftICE/SoftICE_Notes.pdf). The procedure notes in the previous statement are [archive/prior/manual/sources/appendix-g-softice.md](../archive/prior/manual/sources/appendix-g-softice.md) and [archive/prior/manual/sources/appendix-l-bochs.md](../archive/prior/manual/sources/appendix-l-bochs.md).
 
 ## Window classes
 
@@ -24,7 +24,7 @@ The rectangle painter in the SoftICE note is segment `0x83`, reading bounds at `
 
 ## What a dump was
 
-Early captures that looked like memory were SoftICE console logs. A later session with expert mode produced object and page dumps. A dump is evidence for the instruction it was taken at, after the selector is matched back to an NE offset. The crosswalk of one boot's selectors is [archive/prior/maps/wdw-to-ghidra.md](../archive/prior/maps/wdw-to-ghidra.md).
+**Unverified.** Early captures that looked like memory were SoftICE console logs. A later session with expert mode produced object and page dumps. A dump is evidence for the instruction it was taken at, after the selector is matched back to an NE offset. The crosswalk of one boot's selectors is [archive/prior/maps/wdw-to-ghidra.md](../archive/prior/maps/wdw-to-ghidra.md).
 
 ## File read seen live
 

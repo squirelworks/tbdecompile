@@ -21,7 +21,7 @@ The engine notes cite TBpipeline at `93ce117` unless a claim says otherwise. The
 | WV-030 | Thought | Someone outside this set who still holds a native 8.x book has the same problem. |
 | WV-031 | Known | `.tbk` and `.sbk` are the same container. The page name is at offset `0x0B`. |
 | WV-032 | Known | OpenScript `C0`–`DF` is a back-reference, not a call. |
-| WV-033 | Known | A `buttonClick` on `nida81.tbk` `P20000` goes to `P20001` because the handler says so. |
+| WV-033 | Known | A `buttonClick` on `[redacted: book-specific password material, withheld]` `P20000` goes to `P20001` because the handler says so. |
 | WV-034 | Known | `render.html` is written only with `--dbgrender`. |
 | WV-035 | Known | The three hosts are not one program, and they do not share a Windows table. |
 | WV-036 | Known | Pass 06 still exits after `TB80.INI`. The entry does not ask for the book. |
@@ -33,24 +33,26 @@ The engine notes cite TBpipeline at `93ce117` unless a claim says otherwise. The
 | WV-046 | Known | 11.5 with `saveSpecial=true` writes a `.TBK TBX` folder. A `.TBKX` is that folder zipped. |
 | WV-047 | Not true | ToolBook 8.1 is a 32-bit program. |
 | WV-048 | Known | The public Knowledge Base at dennydedmore.com records post-EOL activation constraints, 11.5 Patch 4, and the Repair Kit. |
-| WV-049 | Known | Empty-key `ENCRYPTEX` uses the nine bytes `BMWBMWBMW` at `DS:0x28`, indexed by position modulo 9. |
-| WV-050 | Known | The five NIDA system books store `62 70 49 6a 7a`, which that cipher decrypts to `admin`. |
-| WV-051 | Known | A plain `To Handle` prefix finds 76 handlers in `9e954d01.tbk` and 100 in `nida81.tbk`, and almost all of them are `buttonClick`. |
+| WV-049 | Known | [redacted: book-specific password material, withheld] |
+| WV-050 | Known | [redacted: book-specific password material, withheld] |
+| WV-051 | Known | A plain `To Handle` prefix finds 76 handlers in `[redacted: book-specific password material, withheld]` and 100 in `[redacted: book-specific password material, withheld]`, and almost all of them are `buttonClick`. |
 
 ## Known
 
 ### WV-001
 
-The courses in this work are Nida Corporation electronics lessons, written as Click2learn ToolBook II 8.1 shells. The book version word is `01 00 00 08`. This Nida is not the drug-abuse institute that shares the letters.
+[redacted: book-specific password material, withheld]
 
-Evidence: the shell header, the version word, and the lesson text. Logic Families is `9e954d01.tbk`.
-Falsify: a lesson in the set whose book stream is a different version, or whose text is not the electronics course.
+The book version word is `01 00 00 08`.
+
+Evidence: the shell header and the version word.
+Falsify: a lesson in the set whose book stream is a different version.
 
 ### WV-002
 
 A lesson file begins with a `0xC00` PE stub that has no useful code. The book stream is marked by `ZZZTBKBOOKLOC` and magic `0x22222222`, then `03 4A 42 4F`. The opener is `tbload.exe` through `MINSTB32.dll`.
 
-Evidence: the same layout on the lesson files that have been opened, including `9e954d01.tbk` at file offset `0x9ec`.
+Evidence: the same layout on the lesson files that have been opened, including `[redacted: book-specific password material, withheld]` at file offset `0x9ec`.
 Falsify: a lesson in the set whose JBO stream is not behind that marker.
 
 ### WV-003
@@ -71,11 +73,11 @@ Falsify: a P430 point that the real runtime paints and this layout misses, or a 
 
 ### WV-005
 
-The clean-room reader walks `80 65` pages and pulls field text. On `9e954d01.tbk` that is 129 pages. It extracts Windows BMPs the book already holds, and it draws curves as separate files. The pictures and the shapes are not placed. Quizzes are scraped text, not scored.
+The clean-room reader walks `80 65` pages and pulls field text. On `[redacted: book-specific password material, withheld]` that is 129 pages. It extracts Windows BMPs the book already holds, and it draws curves as separate files. The pictures and the shapes are not placed. Quizzes are scraped text, not scored.
 
 As of TBpipeline `93ce117`, a click is no longer only a quoted page id. See WV-033. The `1.0.0r1` wording of this entry said navigation was the quoted id and not the bytecode. That sentence is retired as WV-041. The reader is still not the engine.
 
-Evidence: a `1.0.0r4` run on `9e954d01.tbk`, and `documentation/openscript.md` at `93ce117`.
+Evidence: a `1.0.0r4` run on `[redacted: book-specific password material, withheld]`, and `documentation/openscript.md` at `93ce117`.
 Falsify: a page whose bitmap is placed by this reader, or a quiz that scores.
 
 ### WV-048
@@ -87,24 +89,18 @@ Falsify: an activation server that still issues new keys, or a Patch 4 that does
 
 ### WV-049
 
-`ENCRYPTEX` with an empty key does not use the 10-byte keyed table. The nine bytes at `DS:0x28` are `BMWBMWBMW`. The index is the character position modulo 9. A letter becomes `((K + c - 0x82) mod 58) + 0x41`. `62 6d 77 62` decrypts to `aaaa`. One `a` encrypts to `62`.
-
-Evidence: `TBCBT` `ENCRYPTEX` / `DECRYPTEX`, and `cipher/empty_key.py` in TBdecompile `816dd12`.
-Falsify: a byte in that function's empty-key path that does not match this formula, or a round-trip of `aaaa` that is not `62 6d 77 62`.
+[redacted: book-specific password material, withheld]
 
 ### WV-050
 
-`nc81base.sbk` stores `62 70 49 6a 7a` at file offset `0x1F6C`. WV-049 decrypts that to `admin`, and encrypting `admin` produces those bytes. `NC81BANK.SBK`, `nc81recs.sbk`, `nc81test.sbk`, and `nc81trnr.sbk` store the same five bytes. This is the author password. Opening the records does not require it.
-
-Evidence: those five files, and the round-trip in TBdecompile `816dd12`.
-Falsify: one of those books whose stored password bytes are not `62 70 49 6a 7a`, or a decrypt of those bytes that is not `admin`.
+[redacted: book-specific password material, withheld]
 
 ### WV-051
 
-Scanning for a plain `To Handle` name and expanding the body finds 76 handlers in `9e954d01.tbk`: 75 are `buttonClick` and one is `EnterPage`. The same scan finds 100 handlers in `nida81.tbk`, all `buttonClick`. The 11.5 export of `nida81.tbk` has eleven handler names. Ten of them are not stored as that plain prefix, so this scan does not see them. `tb80r.sbk` and `nc81base.sbk` return none, because the name is compressed too.
+Scanning for a plain `To Handle` name and expanding the body finds 76 handlers in `[redacted: book-specific password material, withheld]`: 75 are `buttonClick` and one is `EnterPage`. The same scan finds 100 handlers in `[redacted: book-specific password material, withheld]`, all `buttonClick`. The 11.5 export of `[redacted: book-specific password material, withheld]` has eleven handler names. Ten of them are not stored as that plain prefix, so this scan does not see them. `tb80r.sbk` and `[redacted: book-specific password material, withheld]` return none, because the name is compressed too.
 
 Evidence: the expander in openscript_analysis `v1.0.0r9`, run on those books.
-Falsify: a plain `To Handle` name in `nida81.tbk` that is not `buttonClick`, or an `EnterPage` body from `9e954d01.tbk` that does not call `getLogoBook()`.
+Falsify: a plain `To Handle` name in `[redacted: book-specific password material, withheld]` that is not `buttonClick`, or an `EnterPage` body from `[redacted: book-specific password material, withheld]` that does not call `getLogoBook()`.
 
 ## Thought
 

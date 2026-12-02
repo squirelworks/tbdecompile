@@ -1,6 +1,6 @@
 # Overview
 
-The binaries in this work are the TB80 set. Live stops the notes cite were taken on Windows 98 SE.
+**Unverified.** The binaries in this work are the TB80 set. Live stops the notes cite were taken on Windows 98 SE.
 
 The format notes record the book header's version bytes as `01 00 00 08`. Those same notes also call the product ToolBook II 8.1. This write-up uses TB80 for the module family. **Unverified:** which name is printed on the box. No note quoted here gives a version-resource offset that would decide 8.0 or 8.1.
 
@@ -8,7 +8,7 @@ The format notes record the book header's version bytes as `01 00 00 08`. Those 
 
 ## Module map
 
-Roles from the runtime notes. Segment tables stay in the crosswalk.
+**Unverified.** Roles from the runtime notes. Segment tables stay in the crosswalk.
 
 | Module | Role |
 |---|---|
@@ -27,4 +27,4 @@ Roles from the runtime notes. Segment tables stay in the crosswalk.
 
 `CDBSENDCREATE` is ordinal 51 at `12c8:00BC`. It creates or rewrites objects on the author path. The book-open read that was stepped is in [Book file](tbk.md).
 
-JPEG, media, OLE, VBX, and the thunk DLLs are in [Runtimes](runtimes.md).
+**Unverified.** JPEG, media, OLE, VBX, and the thunk DLLs are in [Runtimes](runtimes.md).

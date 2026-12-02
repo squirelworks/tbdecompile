@@ -1,10 +1,10 @@
 # Paint
 
-Shape drawing is in `TB80BAS`. `TB80RTM` owns the window. Reader-level results are the live object and the painters. Author-level results are the create path, and they come second.
+**Unverified.** Shape drawing is in `TB80BAS`. `TB80RTM` owns the window. Reader-level results are the live object and the painters. Author-level results are the create path, and they come second.
 
 ## Reader level
 
-From project notes, cross-checked against `archive/prior/record/05-graphics.md` and the SoftICE print.
+**Unverified.** From project notes, cross-checked against `archive/prior/record/05-graphics.md` and the SoftICE print.
 
 **Verify, and it holds.** The project note names polygon painting as TB80BAS segment `0x82`, `PaintPolygon` at offset `0x376` (`FUN_1408_0376`). The listing rule is `0x1000 + (NE − 1) × 8`. NE segment `0x82` is 130 decimal, and `(130 − 1) × 8 + 0x1000 = 0x1408`. Segment `0x82` and Ghidra base `1408` are that one segment. `FUN_1408_0376` copies the count at object `+0x30` and the point-array pointer at `+0x32`, then calls `GDI!POLYGON`.
 
@@ -18,7 +18,7 @@ From project notes, cross-checked against `archive/prior/record/05-graphics.md` 
 
 **From project notes.** A content rectangle is bounds only: four twip words and a fill. The graphics chapter adds a zero dword, a fill dword, and the marker `01 00 00 04` after those four words. **Unverified** as a named load. The marker is a file observation.
 
-Those two record shapes are the ones a diagram page uses: repeated polygons, and rectangles that store only a box and a fill. Page names are not part of the layout.
+**Unverified.** Those two record shapes are the ones a diagram page uses: repeated polygons, and rectangles that store only a box and a fill. Page names are not part of the layout.
 
 ## Author level
 
@@ -26,7 +26,7 @@ Those two record shapes are the ones a diagram page uses: repeated polygons, and
 
 ## Handoff
 
-Two notes describe the shell's paint case. This page does not merge them into one call list.
+**Unverified.** Two notes describe the shell's paint case. This page does not merge them into one call list.
 
 The paint-path note says `WM_PAINT` calls `CLIENTTOPAGE`, then BAS ordinal 26, `CDBPAINTCLIENT`.
 
@@ -63,8 +63,8 @@ Twip scaling is `FUN_1008_01dd` (`1008:01DD`). See [Objects](objects.md).
 
 **Unverified** as separate store instructions. The same note places a draw object's pattern at `+0x25`, its stroke at `+0x17`, and its fill at `+0x1B`. An earlier listing also saw a pattern index at `+0x17` and `+0x5B`. `+0x17` is already one of the four words `FUN_12c8_0ef8` copies. The notes do not dump both on one object.
 
-Button pictures and the bitmap bytes are in [Objects](objects.md) and [Resources](resources.md).
+**Unverified.** Button pictures and the bitmap bytes are in [Objects](objects.md) and [Resources](resources.md).
 
 ## Hit-testing
 
-No note names a hit-test function or a hit-test offset that this page can cite. The Reader and Author comparison is unpublished. See [Open questions](open-questions.md).
+**Unverified.** No note names a hit-test function or a hit-test offset that this page can cite. The Reader and Author comparison is unpublished. See [Open questions](open-questions.md).

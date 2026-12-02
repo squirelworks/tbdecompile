@@ -1,6 +1,6 @@
 # Runtimes
 
-The process that shows a book is a 32-bit launcher, a 16-bit shell, and `TB80BAS`. Clean-room experiments live under [archive/efforts/](../archive/efforts/). They are not this runtime.
+**Unverified.** The process that shows a book is a 32-bit launcher, a 16-bit shell, and `TB80BAS`. Clean-room experiments live under [archive/efforts/](../archive/efforts/). They are not this runtime.
 
 ## Launch
 
@@ -48,4 +48,4 @@ The process that shows a book is a 32-bit launcher, a 16-bit shell, and `TB80BAS
 
 `linkDLL` libraries add commands when a handler links them. This page does not list them.
 
-Author executables `TB80EDT.DLL` and `TB80.EXE` were not in the image set the notes used. The BAS exports `CDBEDITBOOK`, `CDBVIEWBOOK`, `CDBISVIEWERINGENERICEDITMODE`, and `TBXAUTHORMODE` are present. `CDBSENDCREATE` is the author create path that was read.
+**Verified.** Author executables `TB80EDT.DLL` and `TB80.EXE` were not in the image set the notes used. The BAS exports `CDBEDITBOOK`, `CDBVIEWBOOK`, `CDBISVIEWERINGENERICEDITMODE`, and `TBXAUTHORMODE` are present. `CDBSENDCREATE` (`12c8:00BC`, ordinal 51) is the author create path that was read.

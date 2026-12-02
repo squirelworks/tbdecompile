@@ -1,6 +1,6 @@
 # Modules
 
-Recorded from version resources and export names on the unpacked TB80 images, then checked against the later runtime notes. Segment counts and the NE-to-listing crosswalk stay in [archive/prior/maps/](../archive/prior/maps/). Per-DLL rename folders are in [reference/worldview-v1.0.0r5/Modules/](../reference/worldview-v1.0.0r5/Modules/).
+**Unverified.** Recorded from version resources and export names on the unpacked TB80 images, then checked against the later runtime notes. Segment counts and the NE-to-listing crosswalk stay in [archive/prior/maps/](../archive/prior/maps/). Per-DLL rename folders are in [reference/worldview-v1.0.0r5/Modules/](../reference/worldview-v1.0.0r5/Modules/).
 
 `TB80BAS.DLL` is a 16-bit New Executable. The listing base is `0x1000 + (NE segment − 1) × 8`. See [Overview](overview.md).
 
@@ -37,7 +37,7 @@ Recorded from version resources and export names on the unpacked TB80 images, th
 
 `CDB*` and `OBJ*` are both exported bodies. Ordinals 1 through 56 are `CDB*`. Ordinal 57 is `LOCKPATTERN` (`1098:0876`). `OBJ*` in NE segment 47 (Ghidra `1170`) is allocation, lock, and the object file: `OBJNEWNEAR`, `OBJLOCK`, `OBJUNLOCK`, `OBJFILEOPEN`, `OBJGETHDRLONG`, and the rest of that set. `CDBGETVALUEEX` locks with `OBJLOCKNEAR`, calls the code pointer in the `0x76` slot, and calls `OBJUNLOCK`. The index expression is `(param_7 & 0xff) * 0x76`.
 
-Outside BAS, the import tables that name `TB80BAS` are RTM, CMP, NET, and FLT. RTM's BAS relocations are `CDB*`, `VALUE*`, `STACK*`, `HEAP*` / `TBHEAP*`, and `RESMGR*`. The `OBJ*` name among them is `OBJBOOKVERSION`.
+**Unverified.** Outside BAS, the import tables that name `TB80BAS` are RTM, CMP, NET, and FLT. RTM's BAS relocations are `CDB*`, `VALUE*`, `STACK*`, `HEAP*` / `TBHEAP*`, and `RESMGR*`. The `OBJ*` name among them is `OBJBOOKVERSION`.
 
 ## Compiler, names, drawing, media
 
@@ -62,8 +62,8 @@ Outside BAS, the import tables that name `TB80BAS` are RTM, CMP, NET, and FLT. R
 
 `.sbk` is the same container as `.tbk`. A system book adds script above the book. The Asymetrix reader books named in the catalog are `tb80r.sbk` (reader script), `tb80hyp.sbk` (hyperlink and help), and `tb80anm.sbk` (path animation). They are not the engine. Later notes found compressed handlers in `tb80r.sbk` and found that the 11.5 files which reuse those three names are stubs. See the system-book chapter in [archive/prior/record/](../archive/prior/record/).
 
-Author binaries `TB80EDT.DLL` and `TB80.EXE` were not in the image set. BAS still exports `CDBEDITBOOK`, `CDBVIEWBOOK`, `CDBISVIEWERINGENERICEDITMODE`, and `TBXAUTHORMODE`.
+**Unverified.** Author binaries `TB80EDT.DLL` and `TB80.EXE` were not in the image set. BAS still exports `CDBEDITBOOK`, `CDBVIEWBOOK`, `CDBISVIEWERINGENERICEDITMODE`, and `TBXAUTHORMODE`.
 
 ## What the engine is not
 
-The clean-room readers under [archive/efforts/](../archive/efforts/) walk page markers and draw a subset. They are not `TB80RTM`. The Unicorn hosts did not finish a book open. Windows 98 can step the 16-bit engine. The images call 16-bit `USER`, `GDI`, and `KERNEL`. ToolBook 9.0 is the 32-bit product.
+**Unverified.** The clean-room readers under [archive/efforts/](../archive/efforts/) walk page markers and draw a subset. They are not `TB80RTM`. The Unicorn hosts did not finish a book open. Windows 98 can step the 16-bit engine. The images call 16-bit `USER`, `GDI`, and `KERNEL`. ToolBook 9.0 is the 32-bit product.

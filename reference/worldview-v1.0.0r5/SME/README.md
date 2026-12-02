@@ -13,7 +13,7 @@ He said ToolBook 11.5 has a hidden command that writes this ZIP. If an 8.1 lesso
 Two format notes match what is already known about these files:
 
 - An 8.x book stream begins `03 4A 42 4F`.
-- Later ToolBook files use a PE wrapper. The NIDA 8.1 shells already do. The first `0xC00` bytes are a PE stub, and the JBO stream starts at `ZZZTBKBOOKLOC`.
+- Later ToolBook files use a PE wrapper. The [redacted: book-specific password material, withheld] 8.1 shells already do. The first `0xC00` bytes are a PE stub, and the JBO stream starts at `ZZZTBKBOOKLOC`.
 
 ## Running 11.5
 
@@ -26,11 +26,11 @@ Two format notes match what is already known about these files:
 
 ## Status on 2026-10-12
 
-He had found the archival notes for the path from 8.1 through 11.5 to `.TBKX`, and was testing them before sending the steps. The steps were not in hand when this note was written. No NIDA lesson has been opened in 11.5 yet.
+He had found the archival notes for the path from 8.1 through 11.5 to `.TBKX`, and was testing them before sending the steps. The steps were not in hand when this note was written. No [redacted: book-specific password material, withheld] lesson has been opened in 11.5 yet.
 
 The 8.1 work is unchanged. Page markers, the OpenScript subset, and the polygon painter still stand. `.TBKX` is a second way to read the same books, if 11.5 will open them.
 
-When a machine is free, the test is: install 11.5 in a snapshotted virtual machine, open `9e954d01.tbk`, find the hidden save command, and compare the XML with the `80 65` records.
+When a machine is free, the test is: install 11.5 in a snapshotted virtual machine, open `[redacted: book-specific password material, withheld]`, find the hidden save command, and compare the XML with the `80 65` records.
 
 ## Knowledge Base notes
 

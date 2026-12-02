@@ -1,12 +1,12 @@
 # Chapter: Understanding the ToolBook 8.0 Reverse-Engineering Effort
 
-This chapter summarizes the state of the work on the Nida Corporation ATT Master_3 ToolBook courses (ToolBook II 8.1 shells, book version 01 00 00 08). It is written so that a reader who has not followed every SoftICE session or Ghidra pass can still see what was learned, what already works, and what remains open.
+This chapter summarizes the state of the work on the [redacted: book-specific password material, withheld] ATT Master_3 ToolBook courses (ToolBook II 8.1 shells, book version 01 00 00 08). It is written so that a reader who has not followed every SoftICE session or Ghidra pass can still see what was learned, what already works, and what remains open.
 
 ## 1. What the books are
 
 The course files are classic Asymetrix/Click2learn ToolBook books. Each `.tbk` begins with a short PE stub (0xC00 bytes, no real code) followed by the book body. The magic `ZZZTBKBOOKLOC` and the value `0x22222222` mark the start of the real book data. The opener is `tbload.exe` via `MINSTB32.dll`. The runtime engine that actually interprets the book is the 16-bit NE binary `TB80RTM.EXE` (unpacked from its SLR Optloader wrapper). Supporting DLLs (`TB80BAS`, `TB80CMP`, `TB80BMP`, `TB80UTL`, `TB80W16`, and others) supply object types, painting, OpenScript compilation/expansion, bitmaps, and windowing.
 
-The courses themselves are Navy electronics CAI (not the drug-abuse institute of the same name). `courses.xml` is a menu export that lists 0_MASTER3 plus twenty rating tracks. On disk there are hundreds of lesson `.tbk` files; the work has concentrated on one well-understood example, `9e954d01.tbk` (Logic Families), plus the shared shell `nida81.tbk` and the system books (`nc81base.sbk`, `nc81recs.sbk`, `nc81test.sbk`, `nc81trnr.sbk`, `tb80r.sbk`).
+The courses themselves are Navy electronics CAI (not the drug-abuse institute of the same name). `courses.xml` is a menu export that lists 0_MASTER3 plus twenty rating tracks. On disk there are hundreds of lesson `.tbk` files; the work has concentrated on one well-understood example, `[redacted: book-specific password material, withheld]` ([redacted: book-specific password material, withheld]), plus the shared shell `[redacted: book-specific password material, withheld]` and the system books (`[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `tb80r.sbk`).
 
 ## 2. On-disk structure that is now understood
 
@@ -14,7 +14,7 @@ Page objects are the only records that begin with the marker `80 65 00 05 00 02 
 
 Object-type names (Page, Button, Field, Picture, Polygon, Arc, Curve, Rectangle, etc.) live in a classification table inside `TB80UTL.DLL` and are also present as resources in the system `.sbk` files. The system books are ordinary books. Their scripts have not been fully read. An earlier sentence that called them resource containers with no handlers is retired as WV-024.
 
-OpenScript bytecode is stored in the page records. The keyword tables are NE resources 0x77 and 0x78 in `TB80CMP`. A decoder now correctly expands both the keyword lookups and the 0xC0–0xFF back-references, producing readable handlers (“go to page "P400"”, “send next”, etc.). For `9e954d01.tbk` this yielded dozens of usable handlers.
+OpenScript bytecode is stored in the page records. The keyword tables are NE resources 0x77 and 0x78 in `TB80CMP`. A decoder now correctly expands both the keyword lookups and the 0xC0–0xFF back-references, producing readable handlers (“go to page "P400"”, “send next”, etc.). For `[redacted: book-specific password material, withheld]` this yielded dozens of usable handlers.
 
 Polygon geometry (the case that has been solved) is stored in `14 00 00` subtype-0 records whose kind field is `04 00`. The point count is a word at a known offset, followed by x,y twip pairs. Screen coordinates are obtained by the scale `(stored * 96 + 720) / 1440` (equivalently stored/15 when the DPI factors are 96). Fill color is a dword in the same record. This layout was confirmed both statically and by live GDI!POLYGON traces.
 
@@ -23,11 +23,11 @@ Polygon geometry (the case that has been solved) is stored in `14 00 00` subtype
 Several generations of clean-room readers exist:
 
 - Early HTML/XML viewers walk the page marker, extract text and quoted jumps, and present a frame-plus-book UI.
-- Lessonshell readers hold pages, Next/Back items, quiz choices, and decoded script. The shell walks `gotoPageList`, `setupQuizPage`, and answer handling. Logic Families is the best rendering achieved so far.
+- Lessonshell readers hold pages, Next/Back items, quiz choices, and decoded script. The shell walks `gotoPageList`, `setupQuizPage`, and answer handling. [redacted: book-specific password material, withheld] is the best rendering achieved so far.
 - Python and C++ packages parse a book and emit HTML or drive a simple player. System-book stubs supply the path manager, bookmarking, and popup behavior that lessons expect.
 - A self-contained GUI serves either a raw `.tbk` or a lessonshell JSON, showing page lists, field text, and quoted jumps. Graphics are still omitted.
 
-All of these can already display the textual content, navigation, and quizzes of books that resemble Logic Families. They do not yet paint arbitrary polygons, arcs, curves, or placed bitmaps for the rest of the corpus.
+All of these can already display the textual content, navigation, and quizzes of books that resemble [redacted: book-specific password material, withheld]. They do not yet paint arbitrary polygons, arcs, curves, or placed bitmaps for the rest of the corpus.
 
 ## 4. Dynamic analysis and the live object model
 
@@ -48,7 +48,7 @@ An early working note claimed that the on-disk property header `14 00 00 01` is 
 ## 5. Graphics status
 
 - Embedded Windows BMPs have been carved from the course books (hundreds of unique pictures and icons).
-- The shared near-start graphic is a 581×157 8 bpp gold plate; the nida81 splash is a known 323×344 bitmap.
+- The shared near-start graphic is a 581×157 8 bpp gold plate; the [redacted: book-specific password material, withheld] splash is a known 323×344 bitmap.
 - Polygons on pages such as P430 (the chip) can be extracted and drawn correctly, including pin tips and body.
 - Curves (the flame on P420), arcs, connecting lines, and content rectangles are only partially understood. Some point runs exist in the page blobs but lack a clear header or are computed from bounds at paint time rather than stored.
 - Picture widgets and their placement rectangles are not yet bound to the carved BMPs.
@@ -60,7 +60,7 @@ The single highest-leverage gap is the record-to-runtime-object mapping: given a
 Secondary gaps are:
 
 - Full OpenScript execution (the current readers interpret only the navigation and quiz subset).
-- Robust handling of system-book and cross-book jumps for every lesson, not just Logic Families.
+- Robust handling of system-book and cross-book jumps for every lesson, not just [redacted: book-specific password material, withheld].
 - A convenient way to log the fast open path (SoftICE `BPX \ldots DO` logging, a Watcom debugger session, or a thin logging proxy in the style of the existing TB80BMP proxy).
 
 ## 7. Work recorded after the first binder
@@ -73,7 +73,7 @@ Export names and version resources from the unpacked images are written up in `M
 
 JohnDoe1, a former SumTotal ToolBook writer and support programmer, described a hidden ToolBook 11.5 command that saves a book as `.TBKX`. That file is a ZIP of the media plus an XML description of pages, objects, bounds, layers, and properties. It was introduced around 9.5. The constraints (32-bit 11.5, MSXML 4, the unresettable 30-day trial, and the permanent trial banner on any book the trial saves) are in `SME/README.md`.
 
-As of 2026-10-12 JohnDoe1 was testing the 8.1 to 11.5 to `.TBKX` steps and had not sent them. No NIDA lesson has been opened in 11.5. The personal name and the Knowledge Base address are not in this repository.
+As of 2026-10-12 JohnDoe1 was testing the 8.1 to 11.5 to `.TBKX` steps and had not sent them. No [redacted: book-specific password material, withheld] lesson has been opened in 11.5. The personal name and the Knowledge Base address are not in this repository.
 
 ## 8. What is in this repository
 

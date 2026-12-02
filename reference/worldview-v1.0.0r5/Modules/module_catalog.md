@@ -1,6 +1,6 @@
 # ToolBook II 8.1 module catalog
 
-Recorded 2026-10-11 from version resources and export names on the unpacked images. This is the native path the NIDA lessons use. It is not the DHTML path.
+Recorded 2026-10-11 from version resources and export names on the unpacked images. This is the native path the [redacted: book-specific password material, withheld] lessons use. It is not the DHTML path.
 
 ## Process and thunk
 
@@ -41,7 +41,7 @@ Landmarks: `CDBINIT` is `TB80BAS` ordinal 1, `CDBFILEOPEN` is ordinal 8, `CDBFIL
 
 ## OLE and old extensions
 
-`TB80OLE`, `TB80OCX`, `TB80ACX`, `TB80VBX`, and `TB80RMT` are clipboard, control, and automation support. The course opener does not require `TB80RMT`. None of these are on the path that paints a Logic Families page.
+`TB80OLE`, `TB80OCX`, `TB80ACX`, `TB80VBX`, and `TB80RMT` are clipboard, control, and automation support. The course opener does not require `TB80RMT`. None of these are on the path that paints a [redacted: book-specific password material, withheld] page.
 
 `linkDLL` libraries add commands only when a handler links them: `TBDLG`, `TBWIN`, `TBDOS`, `TBREG`, `TBDB3`, `TBPDX`, `TBCBT`. `TBCBT` is the CBT scoring extension.
 
@@ -52,8 +52,8 @@ Landmarks: `CDBINIT` is `TB80BAS` ordinal 1, `CDBFILEOPEN` is ordinal 8, `CDBFIL
 | `tb80r.sbk` | Reader script. Menu and status behavior that is not in `TB80RTM`. |
 | `tb80hyp.sbk` | Hyperlink and help behavior. |
 | `tb80anm.sbk` | Path animation. |
-| `nc81base.sbk`, `nc81test.sbk`, `nc81recs.sbk`, `nc81trnr.sbk` | NIDA shell: base, test, records, trainer. |
-| `nc81int.dll`, `nc81rec.dll` | Course interop and the record store. Not Asymetrix. |
+| [redacted: book-specific password material, withheld] | [redacted: book-specific password material, withheld] |
+| [redacted: book-specific password material, withheld] | Course interop and the record store. Not Asymetrix. |
 
 A system book adds a script above the book. A `linkDLL` adds commands. Most of what an author treats as ToolBook is one of those two, not a new entry point in `TB80BAS`.
 

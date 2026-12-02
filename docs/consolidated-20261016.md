@@ -1,22 +1,22 @@
 # Consolidated findings — 2026-10-16
 
-From project notes. Source file: `archive/prior/trail/20261016/00-consolidated.md`. The wording below is that note. The password mechanism it points at is [Password](password.md). This page does not add a later finding.
+**Unverified.** From project notes. Source file: `archive/prior/trail/20261016/00-consolidated.md`. The wording below is that note. The password mechanism it points at is [Password](password.md). This page does not add a later finding.
 
-The full statement that expanded this note is [archive/prior/record/](../archive/prior/record/00-how-to-read.md).
+**Unverified.** The full statement that expanded this note is [archive/prior/record/](../archive/prior/record/00-how-to-read.md).
 
-Brings the recent corrections and traces into the operating picture. Older notes that treated `CDBSENDCREATE` as a runtime waypoint are superseded by the finding below.
+**Verified.** `CDBSENDCREATE` is ordinal 51 at `12c8:00BC`. Brings the recent corrections and traces into the operating picture. Older notes that treated it as a runtime waypoint are superseded by the finding below.
 
 ## 1. CDBSENDCREATE is author-only
 
 `CDBSENDCREATE` (BAS ordinal 51, segment 12c8 offset 0xbc) creates or rewrites objects from the Instructor UI. It is not on the runtime book-open path. The runtime reader walks the TBK, recognizes `14 00 00` records, and creates objects without calling it. `FUN_12c8_0ef8` (bounds write) is also downstream of the author path.
 
-Prior notes that listed it as a step between file open and object creation are closed for runtime research. The sheet is `archive/trail/tbwp0025/cdbsendcreate-is-author.md`.
+**Unverified.** Prior notes that listed it as a step between file open and object creation are closed for runtime research. The sheet is `archive/trail/tbwp0025/cdbsendcreate-is-author.md`.
 
 Cross-check: that sheet records the same ordinal and the same offset. `archive/prior/record/04-objects.md` records the same pair, `12c8:00BC`, ordinal 51. A later packet described the offset as unknown. The sheet and the record both name it.
 
 ## 2. WDW traces (tbwp0026)
 
-Three traces, no record reader. The review is `archive/trail/tbwp0026/trace-review.md`.
+**Unverified.** Three traces, no record reader. The review is `archive/trail/tbwp0026/trace-review.md`.
 
 - **W16** (11 shots): platform detection, OLE init, 32-bit thunk setup. No book open. Names in the review: `GETPLATFORMREF`, `IS32BITENV`, `GETRUNTIMELOCALIZEDDLL`, `ACXINITIALIZETOOLBOOKSUPPORT`, `ACXOLEINITIALIZE`, `ASYM_STRINGFROMCLSID`, `SETTHUNKINGLAYERSERRORFUNC`, `LOADLIBRARYEX32W`, `GETPROCADDRESS32W`.
 - **UTL** (53 shots): post-INITTASK utilities, task collections, help, metrics. No record walk. The review names `GETSTRMGRSTRING`, `PLUGINSVCINIT`, `GETTBKINIPROFILEINT`, `INITMETRICS`, `GHEAPCREATE`, and `SYMLOOKUPNUMBER` among them.

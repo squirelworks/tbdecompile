@@ -34,4 +34,6 @@ The TBWorldview package at tag `v1.0.0r5` is [reference/](reference/). Earlier n
 
 ## License
 
-This documentation is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution is to the squirelworks project. Third-party sources are credited in the docs and keep their own rights. The legal text is [LICENSE](LICENSE).
+The new documentation is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): this README, [docs/](docs/), and the index we wrote in [reference/](reference/). Attribution is to the squirelworks project. The legal text is [LICENSE](LICENSE).
+
+`archive/` is not covered by this licence. Third-party material and course-derived extracts, including files kept under `reference/` that came from elsewhere, keep their own rights. Those sources are credited where the docs use them.

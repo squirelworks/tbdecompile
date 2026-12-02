@@ -4,11 +4,11 @@ From project notes, the 2026-10-11 rename pass. A `FUN_` address got a candidate
 
 A later reading of the same body wins when it disagrees with the candidate. `FUN_1040_0970` is `ExpandTextCore` in the CMP list and is the byte classifier in [OpenScript](openscript.md). `FUN_1028_23ec` is only a GDI-category row in `bas_nameable.tsv`. The resource chapter reads that address as the shared extract body. See [Resources](resources.md).
 
-Coverage figures in `naming_summary.md` and `toolbook_naming_progress.md` are that day's counts. They are not retallied here.
+**Unverified.** Coverage figures in `naming_summary.md` and `toolbook_naming_progress.md` are that day's counts. They are not retallied here.
 
 ## TB80BAS
 
-Role in the known-name note: objects, properties, painters, twip scale.
+**Unverified.** Role in the known-name note: objects, properties, painters, twip scale.
 
 | Address | Confirmed name |
 |---|---|
@@ -35,7 +35,7 @@ Role in the known-name note: objects, properties, painters, twip scale.
 
 `PaintPolygon`, `ScaleTwipsToScreen`, and `SetPointArray` are the same addresses the paint notes read. `FUN_13d8_0066` is also the ellipse call registered for class `0xC`. See [Paint](paint.md).
 
-Candidates: [bas_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80bas_knownnames/bas_nameable.tsv).
+**Unverified.** Candidates: [bas_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80bas_knownnames/bas_nameable.tsv).
 
 ## TB80RTM
 
@@ -86,7 +86,7 @@ The shell's paint handoff is still `CLIENTTOPAGE` then BAS ordinal 26. These RTM
 | `FUN_1010_1a28` | `CompilerStrCat` |
 | `FUN_1038_06f8` | `CompilerStrHelper` |
 
-Candidates: [cmp_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80cmp_knownnames/cmp_nameable.tsv).
+**Unverified.** Candidates: [cmp_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80cmp_knownnames/cmp_nameable.tsv).
 
 ## TB80UTL, TB80W16, TB80LNL
 
@@ -115,13 +115,13 @@ Candidates: [cmp_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80cmp_k
 | LNL | `FUN_1040_40f0` | `LnlStrLen` |
 | LNL | `FUN_1090_0130` | `LnlStrCat` |
 
-UTL candidates: [utl_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80utl_knownnames/utl_nameable.tsv). W16: [w16_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80w16_knownnames/w16_nameable.tsv). LNL: [lnl_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80lnl_knownnames/lnl_nameable.tsv).
+**Unverified.** UTL candidates: [utl_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80utl_knownnames/utl_nameable.tsv). W16: [w16_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80w16_knownnames/w16_nameable.tsv). LNL: [lnl_nameable.tsv](../reference/worldview-v1.0.0r5/Modules/tb80lnl_knownnames/lnl_nameable.tsv).
 
 The UTL classification strings (Page, Button, Field, and the rest) are a different table from these alloc and string helpers. The Book Format print puts that name table in `TB80UTL.DLL` at file `0xDED6`. **Unverified** as a code site: no function is named for that file offset.
 
 ## TB80FLT, TB80MM, TB80NET, TB80RCR
 
-These four lists have no nameable TSV in the package.
+**Unverified.** These four lists have no nameable TSV in the package.
 
 | Module | Address | Confirmed name |
 |---|---|---|
@@ -160,4 +160,4 @@ These four lists have no nameable TSV in the package.
 
 `FUN_1008_aa62` is also the first call inside `ASYMTBKFXINIT` in the RCR init note. The rename calls it `RcrStrCpy`. Both sentences are in the notes. See [Runtimes](runtimes.md).
 
-JPG and VBX have confirmed names in `naming_summary.md` (`JpgAlloc`, and six `Vbx*` helpers) and no `*_knownnames` folder in the v1.0.0r5 tree. The summary does not give those JPG and VBX addresses.
+**Unverified.** JPG and VBX have confirmed names in `naming_summary.md` (`JpgAlloc`, and six `Vbx*` helpers) and no `*_knownnames` folder in the v1.0.0r5 tree. The summary does not give those JPG and VBX addresses.

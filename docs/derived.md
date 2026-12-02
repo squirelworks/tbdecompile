@@ -1,12 +1,12 @@
 # Derived indexes
 
-A derived index is built from a listing after the fact. It is not a function in `TB80BAS`, and it is not evidence about a function whose body was read later.
+**Unverified.** A derived index is built from a listing after the fact. It is not a function in `TB80BAS`, and it is not evidence about a function whose body was read later.
 
 ## Collapsed forwarders
 
-[archive/sheets/tbwp0039/redirectors.md](../archive/sheets/tbwp0039/redirectors.md) is that kind of index. Its own heading says it removed mini-functions that only forward to one callee, and it states its own count. The sheet is the list. This page does not copy it.
+**Unverified.** [archive/sheets/tbwp0039/redirectors.md](../archive/sheets/tbwp0039/redirectors.md) is that kind of index. Its own heading says it removed mini-functions that only forward to one callee, and it states its own count. The sheet is the list. This page does not copy it.
 
-The collapse rule, in the sheet's words: a mini-function whose listing shows only a forward to one callee was removed from the working set, and the row records the redirector and the callee.
+**Unverified.** The collapse rule, in the sheet's words: a mini-function whose listing shows only a forward to one callee was removed from the working set, and the row records the redirector and the callee.
 
 **Unverified:** a "3D function web" and a collapse of 140 forwarders. Neither name nor that count appears in the repository. The sheet above is the collapsed-forwarder artifact that does.
 

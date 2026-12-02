@@ -16,19 +16,9 @@ The reader is the product. The host is the instrument. A window that is ToolBook
 
 `--open` does not start the CPU. It expands each handler against the whole file. A lesson stores `to handle` as text. A system book stores the name as keyword opcodes: `80 81` for `to handle`, `80 90 AD` for `to get`.
 
-`nida81.tbk` is 43 pages and 100 handlers whose names are still plain text. `P20000` is:
+[redacted: book-specific password material, withheld]
 
-```
-to handle buttonClick
-  system lastbook
-  lastbook = name of this book
-  system nextpage
-  nextpage = name of this page
-  go to page "P20001" of book "nida81.tbk"
-end
-```
-
-The runner follows that. The click lands on `P20001` because the handler says so. A later page that says `go to page (nextpage) of book (lastbook)` comes back the same way. That is the button in `render.html`. It is not the rest of OpenScript. A quiz still does not score.
+The runner follows the handler. The click lands on the page the handler names. A later page that says `go to page (nextpage) of book (lastbook)` comes back the same way. That is the button in `render.html`. It is not the rest of OpenScript. A quiz still does not score.
 
 `render.html` is written only with `--dbgrender`. A launch that exits does not draw a page. The `1.0.0r1` print said otherwise, because the reader of that week wrote the page on every run.
 

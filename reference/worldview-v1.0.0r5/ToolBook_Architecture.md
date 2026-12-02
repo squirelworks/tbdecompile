@@ -1,6 +1,6 @@
 # Chapter: ToolBook 8 Architecture, Flow, and Pseudocode
 
-This chapter describes the runtime architecture recovered from the ToolBook II 8.1 / TB80 NE binaries, the Nida ATT course books, SoftICE sessions, and Ghidra analysis. It focuses on the native (non-DHTML) path used by the lesson `.tbk` files.
+This chapter describes the runtime architecture recovered from the ToolBook II 8.1 / TB80 NE binaries, the [redacted: book-specific password material, withheld] ATT course books, SoftICE sessions, and Ghidra analysis. It focuses on the native (non-DHTML) path used by the lesson `.tbk` files.
 
 ## 1. High-Level Architecture
 
@@ -36,8 +36,8 @@ ToolBook is an interpreted, object-oriented, event-driven system built around a 
         ▼
    Screen
 
-System books (nida81.tbk, nc81base.sbk, nc81recs.sbk, nc81test.sbk,
-nc81trnr.sbk, tb80r.sbk) supply shell pages, path manager, quiz
+System books ([redacted: book-specific password material, withheld], [redacted: book-specific password material, withheld], [redacted: book-specific password material, withheld], [redacted: book-specific password material, withheld],
+[redacted: book-specific password material, withheld], tb80r.sbk) supply shell pages, path manager, quiz
 helpers, and shared resources. They are loaded by the engine.
 ```
 
@@ -53,9 +53,9 @@ helpers, and shared resources. They are loaded by the engine.
 | TB80BMP.DLL  | Bitmap load, DIB creation, graphic effects |
 | TB80UTL.DLL  | Object classification table, utilities |
 | TB80W16.DLL  | 16-bit thunks / graphics helpers |
-| nida81.tbk   | Shared shell (menus, splash, system pages) |
-| nc81*.sbk    | System books (resources + limited logic) |
-| nc81int.dll / nc81rec.dll | 32-bit PE: trainer hardware + session recording |
+| [redacted: book-specific password material, withheld]   | Shared shell (menus, splash, system pages) |
+| [redacted: book-specific password material, withheld]*.sbk    | System books (resources + limited logic) |
+| [redacted: book-specific password material, withheld] / [redacted: book-specific password material, withheld] | 32-bit PE: trainer hardware + session recording |
 
 ## 2. Book File Layout
 
@@ -89,7 +89,7 @@ flowchart TD
     K --> L[Attach script, properties, children]
     L --> M{More pages?}
     M -->|yes| G
-    M -->|no| N[Load system books<br/>nida81 + nc81*]
+    M -->|no| N[Load system books<br/>[redacted: book-specific password material, withheld] + [redacted: book-specific password material, withheld]*]
     N --> O[Show first page / shell]
     O --> P[Enter message loop]
 ```
@@ -125,7 +125,7 @@ function openBook(path):
             obj.script = extractScript(widgetChunk)   // bytecode
             page.children.append(obj)
 
-    loadSystemBooks(["nida81.tbk", "nc81base.sbk", …])
+    loadSystemBooks(["[redacted: book-specific password material, withheld]", "[redacted: book-specific password material, withheld]", …])
     showPage(book.pages[0] or shellPage)
     return book
 ```
@@ -231,9 +231,9 @@ end
 
 ## 6. System Books and Navigation
 
-- `nida81.tbk`: shell pages (menus, splash, minimum requirements, test console).
-- `nc81base.sbk`, `nc81recs.sbk`, `nc81test.sbk`, `nc81trnr.sbk`: resource containers + helpers (path manager, quiz, recording).
-- Lessons call into them (`initializebase`, `openSession`, `gotoPageList`, `go to page "P310" of book "nida81.tbk"`).
+- `[redacted: book-specific password material, withheld]`: shell pages (menus, splash, minimum requirements, test console).
+- `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`, `[redacted: book-specific password material, withheld]`: resource containers + helpers (path manager, quiz, recording).
+- Lessons call into them (`initializebase`, `openSession`, `gotoPageList`, `go to page "P310" of book "[redacted: book-specific password material, withheld]"`).
 - Cross-book jumps are resolved by the engine’s book table.
 
 ## 7. What Is Solid vs. Still Open
