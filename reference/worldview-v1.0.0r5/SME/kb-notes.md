@@ -1,6 +1,6 @@
 # Knowledge Base notes
 
-Recorded 2026-10-19 from the public ToolBook Knowledge Base preserved after SumTotal retired the product on 31 December 2021. The person who kept it created the original Knowledge Base while at SumTotal and wrote the large majority of the articles. The correspondent's name and the Knowledge Base address are in [tbworldview](https://github.com/squirelworks/tbworldview). The site is public historical material.
+Recorded 2026-10-19 from the public ToolBook Knowledge Base preserved after SumTotal retired the product on 31 December 2021. The person who kept it created the original Knowledge Base while at SumTotal and wrote the large majority of the articles. The correspondent's name and the Knowledge Base address are in [tbworldview](https://github.com/squirelworks/tbworldview/blob/main/docs/history/people.md). The site is public historical material.
 
 ## Activation (post-EOL)
 

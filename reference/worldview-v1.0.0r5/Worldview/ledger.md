@@ -32,7 +32,7 @@ The engine notes cite TBpipeline at `93ce117` unless a claim says otherwise. The
 | WV-045 | Known | A gap in the Ghidra HTML is not proof the function is absent. |
 | WV-046 | Known | 11.5 with `saveSpecial=true` writes a `.TBK TBX` folder. A `.TBKX` is that folder zipped. |
 | WV-047 | Not true | ToolBook 8.1 is a 32-bit program. |
-| WV-048 | Known | The public ToolBook Knowledge Base records post-EOL activation constraints, 11.5 Patch 4, and the Repair Kit. Who hosts it is recorded in tbworldview. |
+| WV-048 | Known | The public ToolBook Knowledge Base records post-EOL activation constraints, 11.5 Patch 4, and the Repair Kit. Who hosts it is recorded in [tbworldview](https://github.com/squirelworks/tbworldview/blob/main/docs/history/people.md). |
 | WV-049 | Known | Empty-key `ENCRYPTEX` uses the nine bytes `BMWBMWBMW` at `DS:0x28`, indexed by position modulo 9. `62 6d 77 62` decrypts to `aaaa`. |
 | WV-050 | Known | The system books share one author-password block. Opening the records system book does not require it. |
 | WV-051 | Known | A plain `To Handle` prefix finds 76 handlers in the shell book and 100 in the worked lesson, and almost all of them are `buttonClick`. |
@@ -80,7 +80,7 @@ Falsify: a page whose bitmap is placed by this reader, or a quiz that scores.
 
 ### WV-048
 
-The public ToolBook Knowledge Base records that no new activations are possible after 31 December 2021, that 11.5 Patch 4 (4 August 2015) supersedes earlier patches and fixes several DHTML and browser issues, and that the Repair Kit is the preferred recovery for a corrupted book. These are historical support facts. They do not change the 8.1 binary findings. The correspondent's name and the Knowledge Base address are in [tbworldview](https://github.com/squirelworks/tbworldview).
+The public ToolBook Knowledge Base records that no new activations are possible after 31 December 2021, that 11.5 Patch 4 (4 August 2015) supersedes earlier patches and fixes several DHTML and browser issues, and that the Repair Kit is the preferred recovery for a corrupted book. These are historical support facts. They do not change the 8.1 binary findings. The correspondent's name and the Knowledge Base address are in [tbworldview](https://github.com/squirelworks/tbworldview/blob/main/docs/history/people.md).
 
 Evidence: the pages summarized in `SME/kb-notes.md` and `Worldview/2026-10-19-kb.md`.
 Falsify: an activation server that still issues new keys, or a Patch 4 that does not contain the listed fixes.
