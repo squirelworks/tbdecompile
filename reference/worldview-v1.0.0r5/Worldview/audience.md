@@ -14,7 +14,7 @@ Two products shared the name. Assistant was templates and no programming. Instru
 
 These are contemporary accounts, not a census. A press release is a press release.
 
-**Known from the books in this project.** [redacted: book-specific password material, withheld]
+**Known from the books in this project.** A contractor wrote the electronics lessons for Navy advanced technical training and shipped them as ToolBook II 8.1 shells. That use is not a clipping. The copyright pages and the lesson text are in the files.
 
 **Named in trade press as users or pilots of the authoring tools.**
 
@@ -27,7 +27,7 @@ These are contemporary accounts, not a census. A press release is a press releas
 
 **Marketing, not a customer list.** A 1999 Asymetrix page said companies like AT&T, Lucent, Metropolitan Life, and Boeing were doing online learning with the company's tools. "Like" is doing a lot of work. That sentence is not evidence those firms ran ToolBook II 8.1, or any particular version.
 
-The Department of Defense was, in Asymetrix's own telling, one of the largest markets for this kind of training software. The interesting part for this project is narrower. The lessons on disk are a training course set, built on the native 8.1 runtime, not the DHTML export and not Librarian.
+The Department of Defense was, in Asymetrix's own telling, one of the largest markets for this kind of training software. The interesting part for this project is narrower. The lessons on disk are one contractor's electronics curriculum for the Navy, built on the native 8.1 runtime, not the DHTML export and not Librarian.
 
 ## Who would care now
 
@@ -35,8 +35,8 @@ Not a new generation of authors. The product is dead. Assistant was already reti
 
 The people who still have a reason:
 
-- Anyone holding an 8.x book they cannot open. That is a 16-bit runtime on a 64-bit machine, which does not start. A 32-bit Windows XP virtual machine still runs it. A reader that does not need the virtual machine is the other way through the same door. [redacted: book-specific password material, withheld] The same door fits other native 8.x CBT that was distributed on CD and then stranded.
-- A school or a contractor that still has the discs. [redacted: book-specific password material, withheld] The lesson half is the books.
+- Anyone holding an 8.x book they cannot open. That is a 16-bit runtime on a 64-bit machine, which does not start. A 32-bit Windows XP virtual machine still runs it. A reader that does not need the virtual machine is the other way through the same door. The Navy electronics lessons are the case this project is for. The same door fits other native 8.x CBT that was distributed on CD and then stranded.
+- A school or a contractor that bought the trainer and still has the discs. The trainer half is the part that talked to the contractor's own systems. The lesson half is the books.
 - An author who still has the `.tbk` and wants the text, the figures, and the questions out. ToolBook 11.5's `.TBKX` export is the vendor's own answer to that, if the old book opens there. It has not been tried on these lessons. See WV-009.
 - Preservation. ToolBook is a 1990 Windows authoring line with a real user conference, a named language, and a body of training material that will not run on a current desktop. That is a software-history problem, not a product problem.
 
