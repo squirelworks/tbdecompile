@@ -68,3 +68,13 @@
 ## Hit-testing
 
 **Unverified.** No note names a hit-test function or a hit-test offset that this page can cite. The Reader and Author comparison is unpublished. See [Open questions](open-questions.md).
+
+## Dated notes, 2026-12-03
+
+The paragraphs above are unchanged. These notes record where opentoolbook8 `148d710` (`SETTLED.md`, `FINDINGS.md`) disagrees with them.
+
+**Arc.** The reader-level row still says four twip pairs from `+0x25`. The on-disk read in [Graphics records](graphics-records.md) says two endpoint pairs, a center, and two radii, and names `FUN_10d8_0d58` and `FUN_13d0_0128`. `FUN_13d0_0128` is in Ghidra base `13D0`, NE segment `0x7B`. `FUN_10a0_0558` is still a different address. Both descriptions stay until one dump shows they are the same object at two stages.
+
+**Polygon count.** The Book Format print still puts the on-disk count at `+0x1A` and the pairs at `+0x22`, with no function cited for that load. The live painter still reads `+0x30` and `+0x32`. The on-disk walk of the class `0x10` records agrees with the live slots: the count is the word at `+0x30` and the near pointer at `+0x32` names the stored points. SETTLED "Polygon", test `tests/test_polygon.py`. The `+0x1A` / `+0x22` sentence is left in place. It still has no named load.
+
+**Stroke at `+0x17`.** The pattern-index reading at `+0x17` stays in the paragraph above. The on-disk read treats `+0x17`, `+0x18`, and `+0x19` as the stroke color and `+0x1B` as the fill, and it puts the line style in a different byte, `+0x22`. SETTLED "Stroke width" and "Class 0x8 colors". The export name for `+0x17` on the angled lines is `RgbStroke`. That does not delete the pattern-index note. It says the two notes are not the same field until one object is dumped both ways.
