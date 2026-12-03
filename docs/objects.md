@@ -60,3 +60,13 @@ Bounds on the live object are four words, left, top, right, bottom, in twips, at
 ## Added from the on-disk read, 2026-12-03
 
 opentoolbook8 `148d710`. The class layouts (arc, pie, polyline, line style, packed pictures, hotword, layer list) are in [Graphics records](graphics-records.md). A hotword is a child of its field, not a page object by itself. A layer list is the back-to-front order of one page or background.
+
+## Caption, font, and the background pointer, 2026-12-03
+
+opentoolbook8 `148d710`. The picture slots above are unchanged.
+
+**Button caption.** **Verified from the on-disk read** in SETTLED "Button caption", test `tests/test_button_caption.py`. A class `0x09` button's word at `+0x22` is a near pointer in the button's segment, or 0. When it is not 0, the bytes there are a C string, the caption. The block is an end word, class 0, the characters, and a 0 byte. The window draws that string centered in the bounds, in the stroke color at `+0x17`, after the picture and the frame. A zero word is no caption.
+
+**Button font.** **Verified from the on-disk read** in the same entry. The word at `+0x24` names the font the way a field's `+0x22` does. The entry is in the list at the book record's `+0x28`. The face name starts the entry. The signed word at entry `+0x20` is minus the character height in page units. In the export that height is the point size in 96-dpi pixels times 15, so 10 points is 195 and 12 points is 240.
+
+**Page to background.** **Verified from the on-disk read** in SETTLED "Background" and "Page records", tests `tests/test_background.py` and `tests/test_page.py`. The far reference at page `+0x47` names the background. The class word immediately before that record is 4. The pattern is at `+0x4B`. Fill red, green, and blue are at `+0x5B`, `+0x5C`, and `+0x5D`. A second color is at `+0x57`, `+0x58`, and `+0x59`, and `+0x5A` is 0. This is the field the paint note already states. The instruction that writes `+0x47` is still not named, so GAP-R1 stays partial.
