@@ -6,7 +6,7 @@ This chapter summarizes the state of the work on the Nida Corporation Navy elect
 
 The course files are classic Asymetrix/Click2learn ToolBook books. Each `.tbk` begins with a short PE stub (0xC00 bytes, no real code) followed by the book body. The magic `ZZZTBKBOOKLOC` and the value `0x22222222` mark the start of the real book data. The opener is `tbload.exe` via `MINSTB32.dll`. The runtime engine that actually interprets the book is the 16-bit NE binary `TB80RTM.EXE` (unpacked from its SLR Optloader wrapper). Supporting DLLs (`TB80BAS`, `TB80CMP`, `TB80BMP`, `TB80UTL`, `TB80W16`, and others) supply object types, painting, OpenScript compilation/expansion, bitmaps, and windowing.
 
-The courses themselves are Navy electronics lessons for advanced technical training, written by a contractor, Nida Corporation (not the drug-abuse institute of the same name). The course menu lists one menu plus twenty rating tracks. On disk there are hundreds of lesson `.tbk` files; the work has concentrated on one well-understood lesson, plus the shared shell book and the system books (the base book, the records book, the test book, the trainer book, and `tb80r.sbk`).
+The courses themselves are Navy electronics lessons for advanced technical training, written by a contractor, Nida Corporation. The course menu lists one menu plus twenty rating tracks. On disk there are hundreds of lesson `.tbk` files; the work has concentrated on one well-understood lesson, plus the shared shell book and the system books (the base book, the records book, the test book, the trainer book, and `tb80r.sbk`).
 
 ## 2. On-disk structure that is now understood
 
