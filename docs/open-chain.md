@@ -21,3 +21,5 @@
 **Unverified.** The function that walks nested `14 00 00` widgets and builds each object. The chain reads an object body by the handle-table length. It was not shown to compare those three bytes.
 
 **Unverified.** Which handler `1180:03C8` returns for the page-sized record. The return that was captured was a different handle. The next stop the notes name is the instruction after that call.
+
+**2026-12-03.** The script messages after the file is open, `enterSystem` through `firstIdle`, and `forward`, are in [System books](system-books.md). They are not steps of this call chain. No address in the table above is claimed as the sender.
