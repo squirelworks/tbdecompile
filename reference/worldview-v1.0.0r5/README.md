@@ -26,7 +26,7 @@ This repository is the notes. It does not contain the ToolBook binaries, the cou
 - `OpenScript/` — bytecode decoder notes
 - `SoftICE/` — dynamic analysis
 - `Runtimes/` — clean-room reader status
-- `SME/` — the ToolBook 11.5 `.TBKX` export and Knowledge Base notes. The correspondent's name and the Knowledge Base address are in [tbworldview](https://github.com/squirelworks/tbworldview).
+- `SME/` — the ToolBook 11.5 `.TBKX` export and Knowledge Base notes. The correspondent's name and the Knowledge Base address are in [tbworldview](https://github.com/squirelworks/tbworldview/blob/main/docs/history/people.md).
 - `Worldview/` — the ledger, the reader notes, the Win16 tangent, and who used ToolBook. The current ledger is `v1.0.0r5`. The printable binder is still the `v1.0.0r4` PDF.
 
 ## Related repositories

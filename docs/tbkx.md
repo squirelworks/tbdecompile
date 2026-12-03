@@ -12,6 +12,6 @@
 
 ## What this page leaves in the source folder
 
-**Unverified.** [reference/worldview-v1.0.0r5/SME/README.md](../reference/worldview-v1.0.0r5/SME/README.md) is the correspondence note. The correspondent's name and the Knowledge Base address are in [tbworldview](https://github.com/squirelworks/tbworldview).
+**Unverified.** [reference/worldview-v1.0.0r5/SME/README.md](../reference/worldview-v1.0.0r5/SME/README.md) is the correspondence note. The correspondent's name and the Knowledge Base address are in [tbworldview](https://github.com/squirelworks/tbworldview/blob/main/docs/history/people.md).
 
 **Unverified.** The hidden-command story in that note was still untested when it was written. The `saveSpecial=true` export above is the path the later format notes checked. Ledger entry WV-009 called the export a conjecture. The format chapter closed that conjecture for the specimen that was exported. WV-046 is the same shape: a `.TBK TBX` folder, and a `.tbkx` that is the folder zipped.

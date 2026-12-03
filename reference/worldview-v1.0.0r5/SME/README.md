@@ -1,6 +1,6 @@
 # ToolBook 11.5 and the TBKX export
 
-Recorded 2026-10-12 from correspondence with the ToolBook writer who kept the public Knowledge Base. The correspondent's name and the Knowledge Base address are in [tbworldview](https://github.com/squirelworks/tbworldview).
+Recorded 2026-10-12 from correspondence with the ToolBook writer who kept the public Knowledge Base. The correspondent's name and the Knowledge Base address are in [tbworldview](https://github.com/squirelworks/tbworldview/blob/main/docs/history/people.md).
 
 ## What the correspondent reported
 
@@ -31,4 +31,4 @@ The unrun check is to open a lesson in 11.5, find the hidden save command, and c
 
 ## Knowledge Base notes
 
-Additional historical support material (activation constraints after EOL, Patch 4 contents, corruption recovery via the Repair Kit, and related publishing notes) is recorded in `kb-notes.md`. The source is the public ToolBook Knowledge Base. The correspondent's name and the Knowledge Base address are in [tbworldview](https://github.com/squirelworks/tbworldview).
+Additional historical support material (activation constraints after EOL, Patch 4 contents, corruption recovery via the Repair Kit, and related publishing notes) is recorded in `kb-notes.md`. The source is the public ToolBook Knowledge Base. The correspondent's name and the Knowledge Base address are in [tbworldview](https://github.com/squirelworks/tbworldview/blob/main/docs/history/people.md).

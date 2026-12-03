@@ -73,7 +73,7 @@ Export names and version resources from the unpacked images are written up in `M
 
 JohnDoe1, a former SumTotal ToolBook writer and support programmer, described a hidden ToolBook 11.5 command that saves a book as `.TBKX`. That file is a ZIP of the media plus an XML description of pages, objects, bounds, layers, and properties. It was introduced around 9.5. The constraints (32-bit 11.5, MSXML 4, and the permanent trial banner on any book the trial saves) are in `SME/README.md`.
 
-As of 2026-10-12 JohnDoe1 was testing the 8.1 to 11.5 to `.TBKX` steps and had not sent them. No lesson from this set has been opened in 11.5. The correspondent's name and the Knowledge Base address are in [tbworldview](https://github.com/squirelworks/tbworldview).
+As of 2026-10-12 JohnDoe1 was testing the 8.1 to 11.5 to `.TBKX` steps and had not sent them. No lesson from this set has been opened in 11.5. The correspondent's name and the Knowledge Base address are in [tbworldview](https://github.com/squirelworks/tbworldview/blob/main/docs/history/people.md).
 
 ## 8. What is in this repository
 
