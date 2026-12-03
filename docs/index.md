@@ -43,7 +43,7 @@ The public pages. Source folders are linked, not copied.
 
 ## Where the sources sit
 
-- [reference/](../reference/) — the tbworldview tag, with course names and WV-049/WV-050 redacted
+- [reference/](../reference/) — the tbworldview tag. WV-049 states the empty-key formula. Course file names stay out. WV-050 does not restate the stored password.
 - [archive/](../archive/) — earlier notes. Not the public account, and not covered by the documentation licence
 Archive files that still name course material are listed in the pull request for the front-door branch, not in this tree.
 

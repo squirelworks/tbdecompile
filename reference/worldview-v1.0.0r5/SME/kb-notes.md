@@ -1,6 +1,6 @@
 # Knowledge Base notes
 
-Recorded 2026-10-19 from the public ToolBook Knowledge Base that a contributor preserved after SumTotal retired the product on 31 December 2021. That contributor created the original Knowledge Base while at SumTotal and wrote the large majority of the articles. The site is public historical material.
+Recorded 2026-10-19 from the ToolBook Knowledge Base that Denny Dedmore preserved and continues to host at https://dennydedmore.com/toolbook/knowledgebase/kb/ after SumTotal retired the product on 31 December 2021. He created the original Knowledge Base while at SumTotal and wrote the large majority of the articles. The site is public historical material.
 
 ## Activation (post-EOL)
 
