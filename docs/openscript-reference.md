@@ -18,6 +18,8 @@ The byte layout and the function offsets are also in [OpenScript](openscript.md)
 
 **Unverified.** Modes 1 and 3 have no branch in `FUN_10d0_12e0`. The symbol map names `1028:203C` `CDBGETHANDLERBREAKCOUNT`, not a script loader.
 
+**2026-12-03.** The on-disk handler for mode 2 is a type 10 resource, pointer at `+9`. The type 9 record with the same id does not hold those bytes. The book's on-disk mode byte in that read is `+0x26`, not the `+0x22` this table cites. Both offsets stay. The page mode at `+0x30` and the word at `+0x2A` are the same pair this table already uses, and those bytes are type 10. A shared script (type `0x13`, also called type 19) is 15 bytes, `0x0202`, pointer at `+9`, payload `01 02 13 00`, handler at the first `80 81`. Detail is in [OpenScript](openscript.md). The sentences above are not replaced.
+
 ## Handler form
 
 **Verified from project notes.** A handler is a block that starts `to handle` and ends at `end`. The notes' own examples of real source, not of bytecode misread as text, are `send next`, `send previous`, and `go to page` with a quoted page id.

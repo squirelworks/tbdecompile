@@ -32,7 +32,8 @@
 |---|---|
 | 1 | Bitmap |
 | 9 | Script resource, when the script mode is 2. See [OpenScript](openscript.md). |
-| `0x13` | Shared script. A separate request from the per-object mode. |
+| `0x13` | Shared script. A separate request from the per-object mode. 2026-12-03: the on-disk record is 15 bytes, pointer at `+9`, handler at the first `80 81`. See [OpenScript](openscript.md). |
+| 10 | The handler bytes when the script mode is 2. The type 9 row with the same id does not hold those bytes. `FUN_10d0_12e0` still names type 9 for the lookup. |
 
 ## Stored bitmaps
 

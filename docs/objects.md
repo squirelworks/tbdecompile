@@ -57,6 +57,10 @@ Bounds on the live object are four words, left, top, right, bottom, in twips, at
 
 **Verified from project notes.** The mode and the resource word depend on the class. The table is in [OpenScript](openscript.md). For an ordinary object the mode is at `+0x0A` and the word is at `+0x0B`.
 
+## Added from the on-disk read, 2026-12-03
+
+opentoolbook8 `148d710`. The class layouts (arc, pie, polyline, line style, packed pictures, hotword, layer list) are in [Graphics records](graphics-records.md). A hotword is a child of its field, not a page object by itself. A layer list is the back-to-front order of one page or background.
+
 ## Caption, font, and the background pointer, 2026-12-03
 
 opentoolbook8 `148d710`. The picture slots above are unchanged.
