@@ -14,7 +14,7 @@ Two products shared the name. Assistant was templates and no programming. Instru
 
 These are contemporary accounts, not a census. A press release is a press release.
 
-**Known from the books in this project.** A contractor wrote the electronics lessons for Navy advanced technical training and shipped them as ToolBook II 8.1 shells. That use is not a clipping. The copyright pages and the lesson text are in the files.
+**Known from the books in this project.** Nida Corporation, a contractor, wrote the electronics lessons for Navy advanced technical training and shipped them as ToolBook II 8.1 shells. That use is not a clipping. The copyright pages and the lesson text are in the files.
 
 **Named in trade press as users or pilots of the authoring tools.**
 

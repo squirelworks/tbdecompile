@@ -19,6 +19,10 @@
 
 **Verified.** Property `0x429d` is handled by `FUN_10e8_0adc`. It falls through to the same return as property `0x400d`: the four bytes at offset `0x5B`, read as one unsigned value.
 
+```
+return *(uint *)(iVar2 + 0x5b);
+```
+
 **Verified.** Ghidra typed that function as returning 16 bits. `TBXGETBKGNDRGBFILLCOLOR` (`1268:0d04`) treats the return as a dword, writes both halves, and clears byte 3. `LOCKPATTERN` reads the same color as the word at `+0x5B` and the word at `+0x5D`. Blue is the byte at `+0x5D`.
 
 ## Pattern

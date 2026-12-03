@@ -41,7 +41,7 @@ The engine notes cite TBpipeline at `93ce117` unless a claim says otherwise. The
 
 ### WV-001
 
-The courses in this work are electronics lessons for Navy advanced technical training, written by a contractor as Click2learn ToolBook II 8.1 shells. The book version word is `01 00 00 08`.
+The courses in this work are Nida Corporation electronics lessons for Navy advanced technical training, written by a contractor as Click2learn ToolBook II 8.1 shells. The book version word is `01 00 00 08`. This Nida is not the drug-abuse institute that shares the letters.
 
 Evidence: the shell header, the version word, and the lesson text.
 Falsify: a lesson in the set whose book stream is a different version, or whose text is not the electronics course.
