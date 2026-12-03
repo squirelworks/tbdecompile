@@ -50,6 +50,7 @@ Suggested order of work, from the notes' own next steps: the runtime record read
 | GAP-O1 | What is the keyword map, including the count's stride? | Partial | `FUN_1040_0970` classifies bytes. The pool is resource `0x77`. The stride "count times 4" is stated and not tied to an instruction (`docs/openscript-reference.md`). | The instruction that reads the count, then one compile-and-expand round trip. |
 | GAP-O2 | Do compile and expand round-trip in Instructor 8? | Untouched | The test is written in `archive/prior/record/06-openscript.md` and not run. | That run, on a short handler, not on a course book. |
 | GAP-O3 | Which expression edge cases does `FUN_1008_2d31` not cover? | Partial | The switch at `1008:2DC7` lists arithmetic and the named math functions (`docs/openscript.md`). Integer versus real, and an empty stack, are not in the note. | Those two inputs, at `1008:2DC7`. |
+| GAP-O4 | Is a mode-2 script a type 9 resource or a type 10 resource, and is the book mode at `+0x22` or `+0x26`? | Partial, Conflict | `FUN_10d0_12e0` says type 9 and book `+0x22` (`docs/openscript.md`). 2026-12-03: the handler bytes are the type 10 record's count at `+9` (`tests/test_resource_script.py`). The type 9 record with the same id does not hold them. The on-disk book mode in that read is the byte at `+0x26`. The two offsets are not shown to be one field. | One stop in `FUN_10d0_12e0` on a book whose type 10 id is known, naming the offset it tests. |
 
 ## Runtime and open path
 

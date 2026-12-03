@@ -46,3 +46,17 @@
 **Unverified:** the body of `TBXEXECSCRIPT` as the routine that runs a handler. The notes did not read those bodies. The role is the name and the export address.
 
 **Verified from project notes.** Expressions that were read are `FUN_1008_2d31` (`1008:2D31`), the switch at `1008:2DC7`. It stays in segment `1008`. The notes say it handles `+`, `-`, `*`, `/`, and `abs`, `sqrt`, `log`, `exp`, `sin`, `cos`, `atan`, `asin`, `acos`, and that it uses the FPU (`FLD`, `FSTP`, `FCLEX`).
+
+## Where the handler bytes are, 2026-12-03
+
+The mode table above is unchanged. opentoolbook8 `148d710` read the bytes on disk. `SETTLED.md` "Resource script" and "Book and page scripts in type 10 resources". Tests: `tests/test_resource_script.py`, `tests/test_hover_handlers.py`.
+
+**Verified from the on-disk read.** A type 10 resource is 15 bytes. It starts with the words `0x0202` and `0x0001`. The word at `+9` is a near pointer. The word at that pointer is a count, and that many bytes are the handler. The last byte of the count is 0. The reader expands the count to source text. The word at `+4` is not the pointer.
+
+**Verified from the on-disk read.** The same id is also in the type 9 directory. The type 9 record with that id does not hold the handler bytes. `FUN_10d0_12e0` still says mode 2 selects a type 9 resource, and `FUN_1028_218a` was called with type 9. That lookup is left as written. It is the directory that also contains the id, not the bytes of the handler.
+
+**Not one offset.** `FUN_10d0_12e0` puts the book's mode in the low two bits of `+0x22`, with the resource word at `+0x24`. The on-disk book record uses the low two bits of the byte at `+0x26`, and the word at `+0x24` is the type 10 id plus 1. Both sentences stay. They are not shown to be the same field. A page or a background whose byte at `+0x30` has low bits 2 keeps its script the same way: the word at `+0x2A` is the type 10 id plus 1. That page pair is the one the table above already names. Three page scripts in the worked lesson are type 10 resources, not inline bytes.
+
+## Shared script, type `0x13`
+
+**Verified from the on-disk read** in SETTLED "Shared script", test `tests/test_shared_click.py`. Type 19 is type `0x13`. The record is 15 bytes and starts with `0x0202`. The word at `+9` is a near pointer. The payload at that pointer starts `01 02 13 00`. The handler is the first `80 81` in that payload, and the expand runs until opcode 0. The shell book has no type 19 directory. The worked lesson has four, ids 100, 101, 102, and 103. Resource 102 begins `to handle buttonClick`. The older sentence that a shared script is a separate request, type `0x13`, agrees with this type number. It did not give this layout.
